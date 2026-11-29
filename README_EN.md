@@ -85,6 +85,7 @@ Cutout, watermark removal, upscaling — usually a preprocessing step.
 - **[Upscayl](https://github.com/upscayl/upscayl)** — Open-source image upscaler that runs locally. Free.
 - **[TinyTools Background Remover](https://tomaserben.com/free-tools/image-background-remover)** — Free cutout tool that runs fully in the browser: photos never upload, no account needed, transparent PNG output. Fits privacy-sensitive preprocessing such as home-shot listings.
 - **[Reletter](https://aiedittextinimage.com/)** — Edit English and Chinese text already printed on product images or packaging. Standard browser editing and watermarked previews are free. Clean PNG exports and Pro redraw use credits.
+- **[StorePolicyCheck](https://storepolicycheck.com/tools/gmc-image-size-checker)** — Read-only batch compliance auditor for Shopify product and gallery images that checks pixel resolution, aspect-ratio distortion, and excessive whitespace against Google Merchant Center image rules, with an open-source MCP server for AI agents; diagnoses image issues only and does not edit or generate images.
 
 ## General Design Platforms
 

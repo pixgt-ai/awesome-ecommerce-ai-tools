@@ -89,6 +89,7 @@
 - **[Upscayl](https://github.com/upscayl/upscayl)** — 开源图片无损放大工具,本地运行,免费。
 - **[TinyTools Background Remover](https://tomaserben.com/free-tools/image-background-remover)** — 浏览器内运行的免费抠图工具,照片不上传服务器,无账号要求,输出透明 PNG,适合家居实拍等隐私敏感的商品图预处理。
 - **[Reletter](https://aiedittextinimage.com/)** — 识别并修改商品照片和包装上的中英文文字。标准编辑和带水印预览可在浏览器中免费使用，无水印下载与 AI 重绘按积分计费。
+- **[StorePolicyCheck](https://storepolicycheck.com/zh/tools/gmc-image-size-checker)** — 面向 Shopify 独立站卖家的商品主图与副图合规批量检测工具，支持免登录外部只读检查商品图片像素尺寸、长宽比异常与过度留白，并提供开源 MCP 协议接口供 AI 智能体调用；仅负责图像合规诊断与问题定位，不提供修图或生图功能。
 
 ## 综合设计平台
 
