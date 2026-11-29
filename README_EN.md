@@ -99,6 +99,7 @@ For batch workloads and integration into your own systems.
 - **[Alibaba Cloud Bailian](https://bailian.console.aliyun.com/)** — Model service platform exposing Tongyi vision models.
 - **[Tencent Cloud MPS](https://cloud.tencent.com/product/mps)** — Media processing service including AI product imagery capabilities.
 - **[Volcengine](https://www.volcengine.com/)** — ByteDance cloud, offers visual generation model APIs.
+- **[FutureWood AI Studio](https://apify.com/futurewood)** — E-commerce product image API suite on Apify covering batch promo-sticker/watermark cleanup, 4K white-background cutouts, and label-preserving lifestyle scene generation; pay-per-image billing with spreadsheet and workflow integration, focused on still imagery rather than virtual try-on or video.
 
 ## General-purpose Image Models
 
