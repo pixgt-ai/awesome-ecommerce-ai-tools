@@ -96,6 +96,7 @@
 
 - **[Canva 可画](https://www.canva.cn/)** — 全球化设计平台,AI 能力持续集成,模板生态最大。
 - **[美间 AI](https://www.meijian.com/)** — 侧重家居软装场景的设计工具。
+- **[Nor Canvas](https://norcanvas.com/)** — 托管的 AI 无限画布工作台，可在同一画布上生成并组合图片、文本和短视频；面向通用创作，不是电商专用套图工具。
 
 ## 云厂商 API 与开发者方案
 

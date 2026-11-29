@@ -91,6 +91,7 @@ Cutout, watermark removal, upscaling — usually a preprocessing step.
 Not e-commerce specific, but strong on templates and collaboration.
 
 - **[Canva](https://www.canva.com/)** — Global design platform with continuously expanding AI features and the largest template ecosystem.
+- **[Nor Canvas](https://norcanvas.com/)** — Hosted AI infinite-canvas workbench for generating and combining images, text, and short videos. General-purpose creation rather than an e-commerce-specific workflow.
 
 ## Cloud APIs & Developer Tools
 
