@@ -103,6 +103,7 @@ For batch workloads and integration into your own systems.
 - **[Tencent Cloud MPS](https://cloud.tencent.com/product/mps)** — Media processing service including AI product imagery capabilities.
 - **[Volcengine](https://www.volcengine.com/)** — ByteDance cloud, offers visual generation model APIs.
 - **[FutureWood AI Studio](https://apify.com/futurewood)** — E-commerce product image API suite on Apify covering batch promo-sticker/watermark cleanup, 4K white-background cutouts, and label-preserving lifestyle scene generation; pay-per-image billing with spreadsheet and workflow integration, focused on still imagery rather than virtual try-on or video.
+- **[Giky API](https://gikyapi.com/)** — Hosted REST API for turning product photos or prompts into short video previews, with asynchronous jobs and prepaid usage pricing.
 
 ## General-purpose Image Models
 
