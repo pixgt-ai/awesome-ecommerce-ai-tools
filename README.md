@@ -68,6 +68,7 @@
 - **[绘蛙 AI](https://www.huiwa.cn/)** — 阿里生态下的电商营销素材工具,含 AI 模特能力。
 - **[Pic Copilot](https://www.piccopilot.com/)** — 阿里国际旗下,面向跨境卖家的商品图与模特图工具。
 - **[Jewelry AI: Product Photos](https://elanorya.com/apps/jewelry-ai)** — 面向小型珠宝卖家的 Android 应用:用一张手机拍摄的戒指、项链、耳环或手链照片生成模特佩戴图,也支持去背景和放大。生成结果可能改变宝石数量等细节,需与实物逐一核对。
+- **[TinTin](https://tintin-x.com/?utm_source=awesome-ecommerce-ai-tools&utm_medium=github)**：上传平铺、衣架或人台拍的服装照，生成真人感的 AI 模特上身图，约一分钟一张；内衣、泳装、纱丽、阿巴耶等品类也能出图，可上传自己的模特照反复复用，并能从同一件衣服生成短视频广告。网页可免注册试一张。很宽的蕾丝边等细节可能变窄，发布前需看特写核对。
 
 ## 带货短视频生成
 

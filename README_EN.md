@@ -65,6 +65,7 @@ Replacing live model shoots with AI-generated models.
 - **[WeShop](https://www.weshop.com/)** — Dedicated AI model and virtual try-on for apparel sellers.
 - **[Pic Copilot](https://www.piccopilot.com/)** — From Alibaba International, product and model imagery for cross-border sellers.
 - **[Jewelry AI: Product Photos](https://elanorya.com/apps/jewelry-ai)** — Android app for small jewelry sellers: places a ring, necklace, earring or bracelet from one phone photo onto a model, and also removes backgrounds and upscales. Generated results can alter small details such as stone count, so each one needs checking against the piece.
+- **[TinTin](https://tintin-x.com/?utm_source=awesome-ecommerce-ai-tools&utm_medium=github)**: Turns a flat-lay, hanger or mannequin photo of a garment into an on-model shot in about a minute, including categories many tools refuse such as lingerie, swimwear, sarees and abayas. You can upload your own model once and reuse her, and turn the same garment into a short video ad. One try works on the site without signup. Very wide lace trims can come out narrower, so check close-ups before publishing.
 
 ## Short-form Product Video
 
