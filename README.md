@@ -92,6 +92,7 @@
 - **[Upscayl](https://github.com/upscayl/upscayl)** — 开源图片无损放大工具,本地运行,免费。
 - **[TinyTools Background Remover](https://tomaserben.com/free-tools/image-background-remover)** — 浏览器内运行的免费抠图工具,照片不上传服务器,无账号要求,输出透明 PNG,适合家居实拍等隐私敏感的商品图预处理。
 - **[Reletter](https://aiedittextinimage.com/)** — 识别并修改商品照片和包装上的中英文文字。标准编辑和带水印预览可在浏览器中免费使用，无水印下载与 AI 重绘按积分计费。
+- **[Unblur Image](https://unblurimage.io/)** — 浏览器端 AI 照片去模糊与清晰度修复工具，用于修复手抖拖影、跑焦和模糊的商品实拍图并保留原片色彩。日常标准分辨率去模糊可免注册免费使用，高分辨率导出与保真模式按积分或订阅计费；专注单张静态照片清晰化，不含抠图换背景或批量套图生成。
 
 ## 综合设计平台
 
