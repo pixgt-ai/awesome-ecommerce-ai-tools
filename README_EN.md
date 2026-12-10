@@ -78,6 +78,7 @@ Generating ready-to-publish short videos from images or product listings.
 - **[Reelpeat](https://www.reelpeat.com/)** — Creates short product videos and ads from product links or images, with script and storyboard review before generation. Trial credits are available; further usage is paid.
 - **[RefVid](https://refvid.com)** — Upload reference images of a product or character once, then generate short videos that keep that subject consistent in every shot. Credit-based billing.
 - **[Starpop](https://starpop.ai)** — AI ad agent that researches customer language and winning ads, then generates UGC, static and video ads for e-commerce, apps and SaaS. Also works through an MCP server in Claude, ChatGPT and Gemini; generation needs a paid plan.
+- **[Vidmoat](https://vidmoat.com)** — Hosted AI video editor: paste a product link or upload footage, describe the ad in plain English, then review and adjust the cut on a multi-track timeline before rendering. Free plan available; higher export quality and volume on paid plans.
 
 ## Basic Image Processing
 
