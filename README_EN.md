@@ -78,6 +78,7 @@ Generating ready-to-publish short videos from images or product listings.
 - **[Reelpeat](https://www.reelpeat.com/)** — Creates short product videos and ads from product links or images, with script and storyboard review before generation. Trial credits are available; further usage is paid.
 - **[RefVid](https://refvid.com)** — Upload reference images of a product or character once, then generate short videos that keep that subject consistent in every shot. Credit-based billing.
 - **[Starpop](https://starpop.ai)** — AI ad agent that researches customer language and winning ads, then generates UGC, static and video ads for e-commerce, apps and SaaS. Also works through an MCP server in Claude, ChatGPT and Gemini; generation needs a paid plan.
+- **[Kleo AI](https://kleooai.com/)** — Chat-based AI studio: turns product photos or a short brief into short videos with Seedance 2.5, Kling 4.0 and Wan 3.0, makes product pictures with Nano Banana Pro, and adds outfit swaps, voiceovers and music; shows the credit cost before each generation. Credit-based billing; also works in Claude and ChatGPT through MCP.
 
 ## Basic Image Processing
 

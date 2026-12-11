@@ -82,6 +82,7 @@
 - **[Reelpeat 帧会卖](https://www.reelpeat.com/)** — 面向电商卖家的商品视频工具，用商品链接或图片制作带货及广告短视频，生成前可审阅脚本和分镜，提供试用积分，后续按用量计费。
 - **[RefVid](https://refvid.com)** — 一次上传商品或角色的参考图,之后生成的每个短视频镜头都保持主体一致。按点数计费。
 - **[Starpop](https://starpop.ai)** — 面向电商、应用和 SaaS 的 AI 广告代理:先研究用户用语和高转化广告,再生成 UGC、静态图和视频广告;也可通过 MCP 服务器在 Claude、ChatGPT 和 Gemini 中使用,生成需付费套餐。
+- **[Kleo AI](https://kleooai.com/)** — 对话式 AI 创作工作室：上传商品图或用文字描述，用 Seedance 2.5、可灵 4.0、Wan 3.0 生成带货短视频，用 Nano Banana Pro 生成商品图，还支持换装、配音和配乐；每次生成前显示所需积分，按积分计费；也可通过 MCP 在 Claude、ChatGPT 中使用。
 
 ## 基础图片处理
 
