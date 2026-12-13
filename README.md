@@ -84,6 +84,8 @@
 - **[Starpop](https://starpop.ai)** — 面向电商、应用和 SaaS 的 AI 广告代理:先研究用户用语和高转化广告,再生成 UGC、静态图和视频广告;也可通过 MCP 服务器在 Claude、ChatGPT 和 Gemini 中使用,生成需付费套餐。
 - **[TalkPix](https://www.talkpix.ai/ecommerce-video-ad-generator)** — 用商品照片生成竖版商品视频广告，也可让 AI 数字人或商品本身"开口"讲解卖点；同一账户还提供商品图生成，并有 REST API 与 MCP 服务器。按一次性点数包计费，无订阅。
 
+- **[Nolyn](https://www.nolyn.ai/ai-product-video-generator)** — 将商品照片与选定的 TikTok 参考视频结合，生成用于展示该商品的短视频广告。
+
 ## 基础图片处理
 
 抠图、去水印、放大、去背景等基础能力,常作为前置步骤。
