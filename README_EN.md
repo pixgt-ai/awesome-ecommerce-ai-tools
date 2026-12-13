@@ -80,6 +80,8 @@ Generating ready-to-publish short videos from images or product listings.
 - **[Starpop](https://starpop.ai)** — AI ad agent that researches customer language and winning ads, then generates UGC, static and video ads for e-commerce, apps and SaaS. Also works through an MCP server in Claude, ChatGPT and Gemini; generation needs a paid plan.
 - **[TalkPix](https://www.talkpix.ai/ecommerce-video-ad-generator)** — Turns product photos into vertical product video ads, including a presenter or the product itself speaking the selling points; the same account also makes product photos and offers a REST API and MCP server. One-time credit packs, no subscription.
 
+- **[Nolyn](https://www.nolyn.ai/ai-product-video-generator)** — Turns a product photo and a selected TikTok reference video into a short ad for that product.
+
 ## Basic Image Processing
 
 Cutout, watermark removal, upscaling — usually a preprocessing step.
