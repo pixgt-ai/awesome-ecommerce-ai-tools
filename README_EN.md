@@ -92,6 +92,7 @@ Cutout, watermark removal, upscaling — usually a preprocessing step.
 - **[TinyTools Background Remover](https://tomaserben.com/free-tools/image-background-remover)** — Free cutout tool that runs fully in the browser: photos never upload, no account needed, transparent PNG output. Fits privacy-sensitive preprocessing such as home-shot listings.
 - **[Reletter](https://aiedittextinimage.com/)** — Edit English and Chinese text already printed on product images or packaging. Standard browser editing and watermarked previews are free. Clean PNG exports and Pro redraw use credits.
 - **[Unblur Image](https://unblurimage.io/)** — Browser-based AI photo deblur and sharpening tool for fixing motion blur, missed focus, and soft product shots while preserving original colors. Standard-resolution deblurring is free without sign-up, while high-resolution exports and fidelity mode use credits or a subscription; focused on single-photo restoration rather than cutout or batch listing generation.
+- **[Zenvasko Image Studio](https://draw.zenvasko.ai/en)** — Zero-signup browser AI product photo editor supporting prompt-based edits, local brush masking, transparent PNG cutouts, and multi-image composition, paired with a client-side white-padding resizer (WebP-to-JPEG conversion and filename CSV export without uploading source files); the AI editor works free without registration and full batch archives use a one-time upgrade, with no virtual try-on or video generation.
 
 ## General Design Platforms
 
