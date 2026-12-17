@@ -81,6 +81,7 @@ Generating ready-to-publish short videos from images or product listings.
 - **[TalkPix](https://www.talkpix.ai/ecommerce-video-ad-generator)** — Turns product photos into vertical product video ads, including a presenter or the product itself speaking the selling points; the same account also makes product photos and offers a REST API and MCP server. One-time credit packs, no subscription.
 
 - **[Nolyn](https://www.nolyn.ai/ai-product-video-generator)** — Turns a product photo and a selected TikTok reference video into a short ad for that product.
+- **[Magic Hour](https://magichour.ai/products/image-to-video)** — Browser-based AI image-to-video and visual creation platform for turning product photos into short promotional clips, with lip sync, AI image editing, and REST API/SDK access for batch workflows; credit-based billing, focused on media generation rather than scraping marketplace product URLs.
 
 ## Basic Image Processing
 

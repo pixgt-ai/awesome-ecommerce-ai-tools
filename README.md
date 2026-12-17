@@ -85,6 +85,7 @@
 - **[TalkPix](https://www.talkpix.ai/ecommerce-video-ad-generator)** — 用商品照片生成竖版商品视频广告，也可让 AI 数字人或商品本身"开口"讲解卖点；同一账户还提供商品图生成，并有 REST API 与 MCP 服务器。按一次性点数包计费，无订阅。
 
 - **[Nolyn](https://www.nolyn.ai/ai-product-video-generator)** — 将商品照片与选定的 TikTok 参考视频结合，生成用于展示该商品的短视频广告。
+- **[Magic Hour](https://magichour.ai/products/image-to-video)** — 浏览器端 AI 图生视频与视觉内容创作平台，可将商品静图转为带货短视频，支持口型同步、换脸与图片编辑，并提供 REST API 与 SDK 用于批量流程；按点数计费，侧重媒体生成而非直接抓取电商商品链接。
 
 ## 基础图片处理
 
