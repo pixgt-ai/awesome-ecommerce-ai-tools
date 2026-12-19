@@ -69,6 +69,7 @@
 - **[Pic Copilot](https://www.piccopilot.com/)** — 阿里国际旗下,面向跨境卖家的商品图与模特图工具。
 - **[Jewelry AI: Product Photos](https://elanorya.com/apps/jewelry-ai)** — 面向小型珠宝卖家的 Android 应用:用一张手机拍摄的戒指、项链、耳环或手链照片生成模特佩戴图,也支持去背景和放大。生成结果可能改变宝石数量等细节,需与实物逐一核对。
 - **[TinTin](https://tintin-x.com/?utm_source=awesome-ecommerce-ai-tools&utm_medium=github)**：上传平铺、衣架或人台拍的服装照，生成真人感的 AI 模特上身图，约一分钟一张；内衣、泳装、纱丽、阿巴耶等品类也能出图，可上传自己的模特照反复复用，并能从同一件衣服生成短视频广告。网页可免注册试一张。很宽的蕾丝边等细节可能变窄，发布前需看特写核对。
+- **[Pixmint (pixmint.ai)](https://pixmint.ai/fashion)** 把平铺或挂拍的服装照做成模特上身图，可复用同一张模特参考照。上架前需对照实物检查领口、印花和纽扣，图片不能用于判断尺码。
 
 ## 带货短视频生成
 
