@@ -57,6 +57,8 @@ Placing a cut-out product into a realistic setting — the most mature capabilit
 
 - **[Vidney](https://vidney.ai/photo-effects/ai-product-photo)**: Generates product images from one uploaded photo with five studio and lifestyle scene presets; fine label text and logos need review before publication.
 
+- **[Ace Data Cloud Studio](https://studio.acedata.cloud/)** — Places an authorized reference product photo into a new scene for a branded customer trial; review labels and logos before publishing.
+
 ## Virtual Try-On & Apparel
 
 Replacing live model shoots with AI-generated models.

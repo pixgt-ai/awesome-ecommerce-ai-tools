@@ -60,6 +60,8 @@
 
 - **[Vidney](https://vidney.ai/photo-effects/ai-product-photo)**：上传一张商品照，选择白底、木桌、大理石、户外或节日礼盒场景生成商品图；发布前需人工核对标签细字和标志。
 
+- **[Ace Data Cloud Studio](https://studio.acedata.cloud/)** — 把已授权的商品照片放进新场景并预留文案位置，可用一个品牌工作台给客户试用；商品标志和细字须人工核对。
+
 ## 模特试穿与服装展示
 
 服装配饰品类的专用能力,用 AI 模特替代真人拍摄。
