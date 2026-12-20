@@ -114,6 +114,7 @@ For batch workloads and integration into your own systems.
 - **[FutureWood AI Studio](https://apify.com/futurewood)** — E-commerce product image API suite on Apify covering batch promo-sticker/watermark cleanup, 4K white-background cutouts, and label-preserving lifestyle scene generation; pay-per-image billing with spreadsheet and workflow integration, focused on still imagery rather than virtual try-on or video.
 - **[Giky API](https://gikyapi.com/)** — Hosted REST API for turning product photos or prompts into short video previews, with asynchronous jobs and prepaid usage pricing.
 - **[Kunavo](https://kunavo.com/docs/images)** — Paid image editing API for changing the background of a product photo. Only models with inpainting support accept a mask to select the area to edit.
+- **[HRES API](https://hresyurii.com/en/background-removal-api/?utm_source=gh-awesome-pixgt)** — Product photo API with a remove.bg-compatible endpoint (`/v1.0/removebg`); the same key also makes pure white marketplace backgrounds, Amazon main images, 4K upscales and product scenes around your own photo. Prepaid pay-per-image packs; n8n node, PyPI and npm packages and an MCP server. Needs a real product photo to start from; check generated scenes before listing.
 
 ## General-purpose Image Models
 
