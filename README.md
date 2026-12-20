@@ -119,6 +119,7 @@
 - **[FutureWood AI Studio](https://apify.com/futurewood)** — 基于 Apify 的电商商品图处理 API 套件，支持批量去促销贴纸水印、4K 超分白底抠图与保留原商品标签的场景图生成，按张计费，支持表格与工作流接入；仅面向静态商品图，不含模特换装与视频生成。
 - **[Giky API](https://gikyapi.com/)** — 文生视频和图生视频的托管 REST API，可将商品图或文字提示转成短片预览；异步任务，预充值按量计费。
 - **[Kunavo](https://kunavo.com/zh/docs/images)** — 通过付费图像编辑 API 为已有商品图更换背景，只有支持局部重绘的模型才能用蒙版指定编辑区域。
+- **[HRES API](https://hresyurii.com/en/background-removal-api/?utm_source=gh-awesome-pixgt)** — 商品图 API，提供与 remove.bg 兼容的接口（`/v1.0/removebg`），同一个密钥还可生成纯白底电商图、亚马逊主图、4K 放大和基于实拍图的商品场景图；按张预付费，提供 n8n 节点、PyPI 和 npm 包以及 MCP 服务器。需要先有一张商品实拍图，生成的场景图上架前需人工核对。
 
 ## 通用生图模型
 
