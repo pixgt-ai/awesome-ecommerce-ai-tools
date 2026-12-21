@@ -43,6 +43,7 @@ Turn a white-background or raw shot into platform-compliant hero and detail imag
 - **[Dondo](https://www.dondo.com/)** — Generates studio and lifestyle product-photo drafts from existing images alongside product SEO and AI-search readiness checks. Merchants review drafts before publishing or exporting; available options vary by platform.
 - **[Imagera](https://imagera.ai/image/product-photography)** — Turns one product photo into studio, lifestyle, poster and marketplace images that keep the product exact, and can turn them into short product videos; paid subscription.
 - **[白底工坊 (White-background Studio)](https://aishushu.com/tu)** — Upload one product photo to get a set of three images: one white-background image and two lifestyle scene images of the same product. Prepaid credits, paid by WeChat Pay (QR code). AI-generated images may differ from the real product, so check them before listing.
+- **[Image2-6.app](https://image2-6.app/)** — AI image generator and product-photo editor built on GPT Image 2.6: edits with multiple reference images, swaps backgrounds while keeping label text legible, and includes free no-login browser image tools; review generated details before listing.
 
 ## Scene Generation & Background Replacement
 
