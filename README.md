@@ -60,8 +60,6 @@
 
 - **[Vidney](https://vidney.ai/photo-effects/ai-product-photo)**：上传一张商品照，选择白底、木桌、大理石、户外或节日礼盒场景生成商品图；发布前需人工核对标签细字和标志。
 
-- **[Ace Data Cloud Studio](https://studio.acedata.cloud/)** — 把已授权的商品照片放进新场景并预留文案位置，可用一个品牌工作台给客户试用；商品标志和细字须人工核对。
-
 ## 模特试穿与服装展示
 
 服装配饰品类的专用能力,用 AI 模特替代真人拍摄。
@@ -110,6 +108,7 @@
 - **[Canva 可画](https://www.canva.cn/)** — 全球化设计平台,AI 能力持续集成,模板生态最大。
 - **[美间 AI](https://www.meijian.com/)** — 侧重家居软装场景的设计工具。
 - **[Nor Canvas](https://norcanvas.com/)** — 托管的 AI 无限画布工作台，可在同一画布上生成并组合图片、文本和短视频；面向通用创作，不是电商专用套图工具。
+- **[Ace Data Cloud Studio](https://studio.acedata.cloud/)** — 通用多模态 AI 创作与白牌分站工作台，支持编辑参考图、制作视觉素材和配置品牌试用入口，面向通用创作和客户试用，专用电商场景图需要另行编排；[商品图实操说明](https://docs.acedata.cloud/zh-Hans/use-cases/branded-ai-business-guide)。
 
 ## 云厂商 API 与开发者方案
 

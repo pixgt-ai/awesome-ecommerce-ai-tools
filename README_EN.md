@@ -57,8 +57,6 @@ Placing a cut-out product into a realistic setting — the most mature capabilit
 
 - **[Vidney](https://vidney.ai/photo-effects/ai-product-photo)**: Generates product images from one uploaded photo with five studio and lifestyle scene presets; fine label text and logos need review before publication.
 
-- **[Ace Data Cloud Studio](https://studio.acedata.cloud/)** — Places an authorized reference product photo into a new scene for a branded customer trial; review labels and logos before publishing.
-
 ## Virtual Try-On & Apparel
 
 Replacing live model shoots with AI-generated models.
@@ -105,6 +103,7 @@ Not e-commerce specific, but strong on templates and collaboration.
 
 - **[Canva](https://www.canva.com/)** — Global design platform with continuously expanding AI features and the largest template ecosystem.
 - **[Nor Canvas](https://norcanvas.com/)** — Hosted AI infinite-canvas workbench for generating and combining images, text, and short videos. General-purpose creation rather than an e-commerce-specific workflow.
+- **[Ace Data Cloud Studio](https://studio.acedata.cloud/)** — General-purpose multimodal AI and white-label workspaces for editing reference images, designing visuals and setting up branded customer trials, with a separate [product-photo walkthrough in Chinese](https://docs.acedata.cloud/zh-Hans/use-cases/branded-ai-business-guide) for building an ecommerce workflow.
 
 ## Cloud APIs & Developer Tools
 
