@@ -105,6 +105,7 @@ Not e-commerce specific, but strong on templates and collaboration.
 
 - **[Canva](https://www.canva.com/)** — Global design platform with continuously expanding AI features and the largest template ecosystem.
 - **[Nor Canvas](https://norcanvas.com/)** — Hosted AI infinite-canvas workbench for generating and combining images, text, and short videos. General-purpose creation rather than an e-commerce-specific workflow.
+- **[Ace Data Cloud Studio](https://studio.acedata.cloud/)** — General-purpose multimodal AI and white-label workspaces for editing reference images, designing visuals and setting up branded customer trials, with a separate [product-photo walkthrough in Chinese](https://docs.acedata.cloud/zh-Hans/use-cases/branded-ai-business-guide) for building an ecommerce workflow.
 
 ## Cloud APIs & Developer Tools
 
