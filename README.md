@@ -88,6 +88,7 @@
 - **[Nolyn](https://www.nolyn.ai/ai-product-video-generator)** — 将商品照片与选定的 TikTok 参考视频结合，生成用于展示该商品的短视频广告。
 - **[Magic Hour](https://magichour.ai/products/image-to-video)** — 浏览器端 AI 图生视频与视觉内容创作平台，可将商品静图转为带货短视频，支持口型同步、换脸与图片编辑，并提供 REST API 与 SDK 用于批量流程；按点数计费，侧重媒体生成而非直接抓取电商商品链接。
 - **[SpokesX](https://www.spokesx.com/)** — 面向品牌与出海团队的 AI 口播及营销短视频工作台：按品牌空间管理商品资料、素材库与可复用 AI 口播演员，支持脚本驱动口播视频和提示词图生视频创作（集成 Seedance、Veo、Nano Banana 等模型），每次生成前显示所需积分并提供发布前人工审阅与本地无水印 MP4 导出；视频生成按订阅积分计费（无免费生成档，另附免登录网页端脚本计时、竖版安全区及披露合规自检工具），侧重基于既有品牌素材与脚本成片，不直接抓取电商平台商品链接，也不会自动核验营销声明。
+- **[Everygen](https://everygen.ai/ai-ugc-ads)** — 上传商品图或粘贴商品链接,选一位 AI 数字人,生成手持商品口播的 9:16 UGC 风格带货广告;也可通过 MCP 服务器在 Claude 和 ChatGPT 中使用。付费使用。
 
 ## 基础图片处理
 
