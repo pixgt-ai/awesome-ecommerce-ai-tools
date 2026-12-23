@@ -117,6 +117,7 @@ For batch workloads and integration into your own systems.
 - **[FutureWood AI Studio](https://apify.com/futurewood)** — E-commerce product image API suite on Apify covering batch promo-sticker/watermark cleanup, 4K white-background cutouts, and label-preserving lifestyle scene generation; pay-per-image billing with spreadsheet and workflow integration, focused on still imagery rather than virtual try-on or video.
 - **[Giky API](https://gikyapi.com/)** — Hosted REST API for turning product photos or prompts into short video previews, with asynchronous jobs and prepaid usage pricing.
 - **[Kunavo](https://kunavo.com/docs/images)** — Paid image editing API for changing the background of a product photo. Only models with inpainting support accept a mask to select the area to edit.
+- **[MartLLM](https://martllm.com/docs/mcp)** — Hosted MCP server and OpenAI-compatible API over image, video and music models; `studio_import_brand` reads a product or store page into name, price, description and up to 12 product images for brand assets, and a quote call can refuse a job that breaks a spend ceiling. Asynchronous jobs, no free tier, models supplied by third-party sellers.
 
 ## General-purpose Image Models
 
