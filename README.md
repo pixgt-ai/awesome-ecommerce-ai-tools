@@ -123,6 +123,7 @@
 - **[FutureWood AI Studio](https://apify.com/futurewood)** — 基于 Apify 的电商商品图处理 API 套件，支持批量去促销贴纸水印、4K 超分白底抠图与保留原商品标签的场景图生成，按张计费，支持表格与工作流接入；仅面向静态商品图，不含模特换装与视频生成。
 - **[Giky API](https://gikyapi.com/)** — 文生视频和图生视频的托管 REST API，可将商品图或文字提示转成短片预览；异步任务，预充值按量计费。
 - **[Kunavo](https://kunavo.com/zh/docs/images)** — 通过付费图像编辑 API 为已有商品图更换背景，只有支持局部重绘的模型才能用蒙版指定编辑区域。
+- **[MartLLM](https://martllm.com/docs/mcp)** — 托管图像、视频与音乐模型的 MCP 服务与 OpenAI 兼容接口，`studio_import_brand` 可读取商品页或店铺页，返回名称、价格、描述与最多 12 个商品的图片，用于生成品牌素材；调用前可报价并设上限拒绝超预算任务。异步任务，无免费额度，模型由第三方卖家提供。
 
 ## 通用生图模型
 
