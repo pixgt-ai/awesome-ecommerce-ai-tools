@@ -116,6 +116,7 @@
 - **[美间 AI](https://www.meijian.com/)** — 侧重家居软装场景的设计工具。
 - **[Nor Canvas](https://norcanvas.com/)** — 托管的 AI 无限画布工作台，可在同一画布上生成并组合图片、文本和短视频；面向通用创作，不是电商专用套图工具。
 - **[Ace Data Cloud Studio](https://studio.acedata.cloud/)** — 通用多模态 AI 创作与白牌分站工作台，支持编辑参考图、制作视觉素材和配置品牌试用入口，面向通用创作和客户试用，专用电商场景图需要另行编排；[商品图实操说明](https://docs.acedata.cloud/zh-Hans/use-cases/branded-ai-business-guide)。
+- **[Kleo AI](https://kleooai.com/)** — 对话式通用 AI 视频、短片、图片与配音创作工作室，支持上传参考图或素材、调用多模型生成与换装，每次生成前展示所需积分，按积分计费；也可通过 MCP 接入 Claude、ChatGPT 等助手。偏通用视觉与短片创作，并非电商专用工作流。
 
 ## 云厂商 API 与开发者方案
 
