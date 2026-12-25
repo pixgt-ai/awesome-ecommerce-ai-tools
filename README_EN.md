@@ -42,6 +42,8 @@ Turn a white-background or raw shot into platform-compliant hero and detail imag
 - **[Gaoding](https://www.gaoding.com/)** — Template-driven e-commerce visual tool with a large library of hero and detail-page layouts.
 - **[Dondo](https://www.dondo.com/)** — Generates studio and lifestyle product-photo drafts from existing images alongside product SEO and AI-search readiness checks. Merchants review drafts before publishing or exporting; available options vary by platform.
 - **[Imagera](https://imagera.ai/image/product-photography)** — Turns one product photo into studio, lifestyle, poster and marketplace images that keep the product exact, and can turn them into short product videos; paid subscription.
+- **[白底工坊 (White-background Studio)](https://aishushu.com/tu)** — Upload one product photo to get a set of three images: one white-background image and two lifestyle scene images of the same product. Prepaid credits, paid by WeChat Pay (QR code). AI-generated images may differ from the real product, so check them before listing.
+- **[Image2-6.app](https://image2-6.app/)** — AI image generator and product-photo editor built on GPT Image 2.6: edits with multiple reference images, swaps backgrounds while keeping label text legible, and includes free no-login browser image tools; review generated details before listing.
 
 ## Scene Generation & Background Replacement
 
@@ -54,6 +56,8 @@ Placing a cut-out product into a realistic setting — the most mature capabilit
 - **[Flair AI](https://flair.ai/)** — Design-led, supports custom composition and prop placement. Suited to brands with specific art direction.
 - **[Claid.ai](https://claid.ai/)** — Image enhancement and scene generation API aimed at marketplaces and high-volume sellers.
 
+- **[Vidney](https://vidney.ai/photo-effects/ai-product-photo)**: Generates product images from one uploaded photo with five studio and lifestyle scene presets; fine label text and logos need review before publication.
+
 ## Virtual Try-On & Apparel
 
 Replacing live model shoots with AI-generated models.
@@ -61,6 +65,9 @@ Replacing live model shoots with AI-generated models.
 - **[PixGT](https://www.pixgt.cn)** — Covers garment try-on, model swapping, accessory wear and pose variation, so one product can be shot across different models, poses and styling in batch.
 - **[WeShop](https://www.weshop.com/)** — Dedicated AI model and virtual try-on for apparel sellers.
 - **[Pic Copilot](https://www.piccopilot.com/)** — From Alibaba International, product and model imagery for cross-border sellers.
+- **[Jewelry AI: Product Photos](https://elanorya.com/apps/jewelry-ai)** — Android app for small jewelry sellers: places a ring, necklace, earring or bracelet from one phone photo onto a model, and also removes backgrounds and upscales. Generated results can alter small details such as stone count, so each one needs checking against the piece.
+- **[TinTin](https://tintin-x.com/?utm_source=awesome-ecommerce-ai-tools&utm_medium=github)**: Turns a flat-lay, hanger or mannequin photo of a garment into an on-model shot in about a minute, including categories many tools refuse such as lingerie, swimwear, sarees and abayas. You can upload your own model once and reuse her, and turn the same garment into a short video ad. One try works on the site without signup. Very wide lace trims can come out narrower, so check close-ups before publishing.
+- **[Pixmint (pixmint.ai)](https://pixmint.ai/fashion)** Turns flat-lay or hanger photos into on-model images using a reusable model reference. Check the collar, print and buttons against the garment before listing. The preview cannot establish fit.
 
 ## Short-form Product Video
 
@@ -70,6 +77,17 @@ Generating ready-to-publish short videos from images or product listings.
 - **[Jimeng AI](https://jimeng.jianying.com/)** — ByteDance's image-to-video tool, well integrated with the Douyin ecosystem.
 - **[Vizgo](https://vizgo.ai/)** — AI video generation supporting product footage.
 - **[AdMakeAI](https://admakeai.com)** — AI ad creative for Facebook, Instagram and TikTok advertisers: turns a product photo into ad images in every Meta placement size and UGC-style vertical video ads with AI avatars, and shows the ads competitors keep running in the Meta Ad Library so you can remake a format with your own product. Credit-based billing; video ads need a paid plan.
+- **[Reelpeat](https://www.reelpeat.com/)** — Creates short product videos and ads from product links or images, with script and storyboard review before generation. Trial credits are available; further usage is paid.
+- **[RefVid](https://refvid.com)** — Upload reference images of a product or character once, then generate short videos that keep that subject consistent in every shot. Credit-based billing.
+- **[Starpop](https://starpop.ai)** — AI ad agent that researches customer language and winning ads, then generates UGC, static and video ads for e-commerce, apps and SaaS. Also works through an MCP server in Claude, ChatGPT and Gemini; generation needs a paid plan.
+- **[TalkPix](https://www.talkpix.ai/ecommerce-video-ad-generator)** — Turns product photos into vertical product video ads, including a presenter or the product itself speaking the selling points; the same account also makes product photos and offers a REST API and MCP server. One-time credit packs, no subscription.
+
+- **[Nolyn](https://www.nolyn.ai/ai-product-video-generator)** — Turns a product photo and a selected TikTok reference video into a short ad for that product.
+- **[Magic Hour](https://magichour.ai/products/image-to-video)** — Browser-based AI image-to-video and visual creation platform for turning product photos into short promotional clips, with lip sync, AI image editing, and REST API/SDK access for batch workflows; credit-based billing, focused on media generation rather than scraping marketplace product URLs.
+- **[SpokesX](https://www.spokesx.com/)** — AI spokesperson and product marketing video workspace for brands and agencies: organizes product context, uploaded brand assets, and reusable AIGC presenters per brand space, pairing script-driven spokesperson clips with prompt-based video and image generation (including Seedance, Veo, and Nano Banana models), upfront credit quotes, human pre-publish review, and local MP4 downloads; subscription credit-based billing with no free video generation tier (free no-signup browser utilities are available for script timing, vertical safe-zone framing, and disclosure checks), focused on producing clips from uploaded brand materials rather than scraping marketplace product URLs or verifying marketing claims.
+- **[Everygen](https://everygen.ai/ai-ugc-ads)** — Upload a product photo or paste its link, pick an AI actor, and get a 9:16 UGC-style ad where the actor holds the product and talks to camera. Also works through an MCP server in Claude and ChatGPT. Paid.
+- **[Bonega.ai](https://bonega.ai/en/lp/image-to-video)** — Turns a product photo into a short 16:9 or 9:16 clip from a written prompt, and extends a clip you already have. Clips are silent, with no AI presenter and no import from a product link; fine label text should be checked in every take. Paid, with one-time credit packs.
+- **[makeaicreator](https://makeaicreator.com/)** — Designs a consistent AI influencer from a plain-language brief, then generates face-locked photos, voiceover clips, and product-in-hand scenes for listings and paid social.
 - **[RemakeThat](https://remakethat.com/)** — Paste a link to a proven TikTok/Facebook video and get an original script plus a faceless short-form selling clip; takes a video link as input rather than a product photo, suited to testing affiliate picks.
 
 ## Basic Image Processing
@@ -79,12 +97,18 @@ Cutout, watermark removal, upscaling — usually a preprocessing step.
 - **[PicWish](https://picwish.com/)** — Cutout, restoration and upscaling with a reasonably generous free tier.
 - **[remove.bg](https://www.remove.bg/)** — Long-standing automatic background removal with a stable API, commonly embedded in pipelines.
 - **[Upscayl](https://github.com/upscayl/upscayl)** — Open-source image upscaler that runs locally. Free.
+- **[TinyTools Background Remover](https://tomaserben.com/free-tools/image-background-remover)** — Free cutout tool that runs fully in the browser: photos never upload, no account needed, transparent PNG output. Fits privacy-sensitive preprocessing such as home-shot listings.
+- **[Reletter](https://aiedittextinimage.com/)** — Edit English and Chinese text already printed on product images or packaging. Standard browser editing and watermarked previews are free. Clean PNG exports and Pro redraw use credits.
+- **[Unblur Image](https://unblurimage.io/)** — Browser-based AI photo deblur and sharpening tool for fixing motion blur, missed focus, and soft product shots while preserving original colors. Standard-resolution deblurring is free without sign-up, while high-resolution exports and fidelity mode use credits or a subscription; focused on single-photo restoration rather than cutout or batch listing generation.
+- **[Zenvasko Image Studio](https://draw.zenvasko.ai/en)** — Zero-signup browser AI product photo editor supporting prompt-based edits, local brush masking, transparent PNG cutouts, and multi-image composition, paired with a client-side white-padding resizer (WebP-to-JPEG conversion and filename CSV export without uploading source files); the AI editor works free without registration and full batch archives use a one-time upgrade, with no virtual try-on or video generation.
 
 ## General Design Platforms
 
 Not e-commerce specific, but strong on templates and collaboration.
 
 - **[Canva](https://www.canva.com/)** — Global design platform with continuously expanding AI features and the largest template ecosystem.
+- **[Nor Canvas](https://norcanvas.com/)** — Hosted AI infinite-canvas workbench for generating and combining images, text, and short videos. General-purpose creation rather than an e-commerce-specific workflow.
+- **[Ace Data Cloud Studio](https://studio.acedata.cloud/)** — General-purpose multimodal AI and white-label workspaces for editing reference images, designing visuals and setting up branded customer trials, with a separate [product-photo walkthrough in Chinese](https://docs.acedata.cloud/zh-Hans/use-cases/branded-ai-business-guide) for building an ecommerce workflow.
 
 ## Cloud APIs & Developer Tools
 
@@ -93,6 +117,10 @@ For batch workloads and integration into your own systems.
 - **[Alibaba Cloud Bailian](https://bailian.console.aliyun.com/)** — Model service platform exposing Tongyi vision models.
 - **[Tencent Cloud MPS](https://cloud.tencent.com/product/mps)** — Media processing service including AI product imagery capabilities.
 - **[Volcengine](https://www.volcengine.com/)** — ByteDance cloud, offers visual generation model APIs.
+- **[FutureWood AI Studio](https://apify.com/futurewood)** — E-commerce product image API suite on Apify covering batch promo-sticker/watermark cleanup, 4K white-background cutouts, and label-preserving lifestyle scene generation; pay-per-image billing with spreadsheet and workflow integration, focused on still imagery rather than virtual try-on or video.
+- **[Giky API](https://gikyapi.com/)** — Hosted REST API for turning product photos or prompts into short video previews, with asynchronous jobs and prepaid usage pricing.
+- **[Kunavo](https://kunavo.com/docs/images)** — Paid image editing API for changing the background of a product photo. Only models with inpainting support accept a mask to select the area to edit.
+- **[MartLLM](https://martllm.com/docs/mcp)** — Hosted MCP server and OpenAI-compatible API over image, video and music models; `studio_import_brand` reads a product or store page into name, price, description and up to 12 product images for brand assets, and a quote call can refuse a job that breaks a spend ceiling. Asynchronous jobs, no free tier, models supplied by third-party sellers.
 
 ## General-purpose Image Models
 
