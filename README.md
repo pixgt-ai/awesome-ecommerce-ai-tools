@@ -41,6 +41,10 @@
 - **[美图设计室](https://www.designkit.com/)** — 美图旗下电商设计工具,商品图、海报、抠图一站式,中文场景模板丰富。
 - **[稿定设计](https://www.gaoding.com/)** — 模板驱动的电商视觉工具,主图 / 详情页 / 促销海报模板量大。
 - **[创客贴](https://www.chuangkit.com/)** — 在线平面设计工具,含大量电商主图模板。
+- **[Dondo](https://www.dondo.com/)** — 从现有图片生成棚拍和生活场景商品图草稿，同时提供商品 SEO 和 AI 搜索准备度检查。商家先审核草稿，再发布或导出；可用选项因平台而异。
+- **[Imagera](https://imagera.ai/image/product-photography)** — 上传一张商品图，生成棚拍、生活场景、海报和平台主图，并保持商品外观一致；同一商品还可做成带货短视频，付费订阅制。
+- **[白底工坊](https://aishushu.com/tu)** — 上传一张商品照片，生成一套 3 张图：1 张白底图 + 2 张同一商品的生活场景图，按积分预付、用微信扫码付款；生成图可能与实物不完全一致，上架前需自行核对。
+- **[Image2-6.app](https://image2-6.app/)** — 基于 OpenAI GPT Image 2.6 的 AI 生图与商品图编辑工作台，支持多张参考图编辑、替换背景并保持标签文字清晰，另提供免登录的本地图片小工具；生成结果上架前建议人工核对细节。
 
 ## 场景图与背景替换
 
@@ -53,6 +57,9 @@
 - **[Flair AI](https://flair.ai/)** — 设计感强,支持自定义构图与道具摆放,适合品牌调性要求高的场景。
 - **[Claid.ai](https://claid.ai/)** — 面向电商平台与规模化卖家的图片增强与场景生成 API。
 - **[堆友 AI](https://d.design/)** — 阿里旗下设计资源平台,含 AI 商品场景图能力。
+- **[AdVariq](https://advariq.com/)** — AI 广告创意与商品视觉生成工具，支持爆款广告复刻、商品图智能编辑与场景背景替换。
+
+- **[Vidney](https://vidney.ai/photo-effects/ai-product-photo)**：上传一张商品照，选择白底、木桌、大理石、户外或节日礼盒场景生成商品图；发布前需人工核对标签细字和标志。
 
 ## 模特试穿与服装展示
 
@@ -61,6 +68,9 @@
 - **[WeShop 唯象](https://www.weshop.com/)** — 专注服装电商的 AI 模特与试穿,国内服装卖家使用较广。
 - **[绘蛙 AI](https://www.huiwa.cn/)** — 阿里生态下的电商营销素材工具,含 AI 模特能力。
 - **[Pic Copilot](https://www.piccopilot.com/)** — 阿里国际旗下,面向跨境卖家的商品图与模特图工具。
+- **[Jewelry AI: Product Photos](https://elanorya.com/apps/jewelry-ai)** — 面向小型珠宝卖家的 Android 应用:用一张手机拍摄的戒指、项链、耳环或手链照片生成模特佩戴图,也支持去背景和放大。生成结果可能改变宝石数量等细节,需与实物逐一核对。
+- **[TinTin](https://tintin-x.com/?utm_source=awesome-ecommerce-ai-tools&utm_medium=github)**：上传平铺、衣架或人台拍的服装照，生成真人感的 AI 模特上身图，约一分钟一张；内衣、泳装、纱丽、阿巴耶等品类也能出图，可上传自己的模特照反复复用，并能从同一件衣服生成短视频广告。网页可免注册试一张。很宽的蕾丝边等细节可能变窄，发布前需看特写核对。
+- **[Pixmint (pixmint.ai)](https://pixmint.ai/fashion)** 把平铺或挂拍的服装照做成模特上身图，可复用同一张模特参考照。上架前需对照实物检查领口、印花和纽扣，图片不能用于判断尺码。
 
 ## 带货短视频生成
 
@@ -69,6 +79,18 @@
 - **[PixGT](https://www.pixgt.cn)** — 白底图直接生成带货短视频,与商品套图同一套工作流。
 - **[即梦 AI](https://jimeng.jianying.com/)** — 字节旗下,图生视频能力强,与抖音生态衔接顺畅。
 - **[Vizgo](https://vizgo.ai/)** — AI 视频生成工具,支持商品素材成片。
+- **[Wizmade](https://wizmade.si/)** — 多模型 AI 视频与生图平台，集成 Kling、Veo、Seedance 与特效成片。
+- **[AdMakeAI](https://admakeai.com)** — 面向 Facebook、Instagram 和 TikTok 投放的 AI 广告素材工具，一张商品图生成 Meta 各版位尺寸的广告图和 AI 数字人出镜的 UGC 风格竖版视频广告，也能查看竞品在 Meta 广告库里持续投放的广告，用自己的商品复刻同类形式。按点数计费，视频广告需付费套餐。
+- **[Reelpeat 帧会卖](https://www.reelpeat.com/)** — 面向电商卖家的商品视频工具，用商品链接或图片制作带货及广告短视频，生成前可审阅脚本和分镜，提供试用积分，后续按用量计费。
+- **[RefVid](https://refvid.com)** — 一次上传商品或角色的参考图,之后生成的每个短视频镜头都保持主体一致。按点数计费。
+- **[Starpop](https://starpop.ai)** — 面向电商、应用和 SaaS 的 AI 广告代理:先研究用户用语和高转化广告,再生成 UGC、静态图和视频广告;也可通过 MCP 服务器在 Claude、ChatGPT 和 Gemini 中使用,生成需付费套餐。
+- **[TalkPix](https://www.talkpix.ai/ecommerce-video-ad-generator)** — 用商品照片生成竖版商品视频广告，也可让 AI 数字人或商品本身"开口"讲解卖点；同一账户还提供商品图生成，并有 REST API 与 MCP 服务器。按一次性点数包计费，无订阅。
+
+- **[Nolyn](https://www.nolyn.ai/ai-product-video-generator)** — 将商品照片与选定的 TikTok 参考视频结合，生成用于展示该商品的短视频广告。
+- **[Magic Hour](https://magichour.ai/products/image-to-video)** — 浏览器端 AI 图生视频与视觉内容创作平台，可将商品静图转为带货短视频，支持口型同步、换脸与图片编辑，并提供 REST API 与 SDK 用于批量流程；按点数计费，侧重媒体生成而非直接抓取电商商品链接。
+- **[SpokesX](https://www.spokesx.com/)** — 面向品牌与出海团队的 AI 口播及营销短视频工作台：按品牌空间管理商品资料、素材库与可复用 AI 口播演员，支持脚本驱动口播视频和提示词图生视频创作（集成 Seedance、Veo、Nano Banana 等模型），每次生成前显示所需积分并提供发布前人工审阅与本地无水印 MP4 导出；视频生成按订阅积分计费（无免费生成档，另附免登录网页端脚本计时、竖版安全区及披露合规自检工具），侧重基于既有品牌素材与脚本成片，不直接抓取电商平台商品链接，也不会自动核验营销声明。
+- **[Everygen](https://everygen.ai/ai-ugc-ads)** — 上传商品图或粘贴商品链接,选一位 AI 数字人,生成手持商品口播的 9:16 UGC 风格带货广告;也可通过 MCP 服务器在 Claude 和 ChatGPT 中使用。付费使用。
+- **[Bonega.ai](https://bonega.ai/en/lp/image-to-video)** — 用一张商品照片和文字提示生成 16:9 或 9:16 短视频,也可续写已有的视频片段。生成的视频没有声音,不提供数字人口播,也不支持通过商品链接导入;包装上的小字需逐条检查。付费使用,提供一次性点数包。
 - **[makeaicreator](https://makeaicreator.com/)** — 一句话描述生成形象统一的 AI 达人,再生成同脸商品图、口播短视频与产品出镜场景,用于商品页与投流素材。
 
 ## 基础图片处理
@@ -78,6 +100,10 @@
 - **[佐糖 PicWish](https://picwish.cn/)** — 抠图、修复、放大,免费额度较友好。
 - **[remove.bg](https://www.remove.bg/)** — 老牌自动抠图工具,API 稳定,常被集成进工作流。
 - **[Upscayl](https://github.com/upscayl/upscayl)** — 开源图片无损放大工具,本地运行,免费。
+- **[TinyTools Background Remover](https://tomaserben.com/free-tools/image-background-remover)** — 浏览器内运行的免费抠图工具,照片不上传服务器,无账号要求,输出透明 PNG,适合家居实拍等隐私敏感的商品图预处理。
+- **[Reletter](https://aiedittextinimage.com/)** — 识别并修改商品照片和包装上的中英文文字。标准编辑和带水印预览可在浏览器中免费使用，无水印下载与 AI 重绘按积分计费。
+- **[Unblur Image](https://unblurimage.io/)** — 浏览器端 AI 照片去模糊与清晰度修复工具，用于修复手抖拖影、跑焦和模糊的商品实拍图并保留原片色彩。日常标准分辨率去模糊可免注册免费使用，高分辨率导出与保真模式按积分或订阅计费；专注单张静态照片清晰化，不含抠图换背景或批量套图生成。
+- **[Zenvasko Image Studio](https://draw.zenvasko.ai)** — 免注册网页端 AI 商品修图、局部涂抹重绘、透明 PNG 抠图与多图合成工作台，并配套纯本地浏览器白底补白工具（支持商品图等比居中补白与 WebP 转 JPEG 打包导出，原图不上传服务器）；当前图像工作台免登录免费使用，批量导出归档为一次性买断，不含 AI 模特试穿或带货短视频。
 
 ## 综合设计平台
 
@@ -85,6 +111,8 @@
 
 - **[Canva 可画](https://www.canva.cn/)** — 全球化设计平台,AI 能力持续集成,模板生态最大。
 - **[美间 AI](https://www.meijian.com/)** — 侧重家居软装场景的设计工具。
+- **[Nor Canvas](https://norcanvas.com/)** — 托管的 AI 无限画布工作台，可在同一画布上生成并组合图片、文本和短视频；面向通用创作，不是电商专用套图工具。
+- **[Ace Data Cloud Studio](https://studio.acedata.cloud/)** — 通用多模态 AI 创作与白牌分站工作台，支持编辑参考图、制作视觉素材和配置品牌试用入口，面向通用创作和客户试用，专用电商场景图需要另行编排；[商品图实操说明](https://docs.acedata.cloud/zh-Hans/use-cases/branded-ai-business-guide)。
 
 ## 云厂商 API 与开发者方案
 
@@ -93,6 +121,10 @@
 - **[阿里云百炼](https://bailian.console.aliyun.com/)** — 模型服务平台,可调用通义系视觉模型。
 - **[腾讯云 MPS](https://cloud.tencent.com/product/mps)** — 媒体处理服务,含 AI 商品套图相关能力。
 - **[火山引擎](https://www.volcengine.com/)** — 字节云服务,提供视觉生成模型 API。
+- **[FutureWood AI Studio](https://apify.com/futurewood)** — 基于 Apify 的电商商品图处理 API 套件，支持批量去促销贴纸水印、4K 超分白底抠图与保留原商品标签的场景图生成，按张计费，支持表格与工作流接入；仅面向静态商品图，不含模特换装与视频生成。
+- **[Giky API](https://gikyapi.com/)** — 文生视频和图生视频的托管 REST API，可将商品图或文字提示转成短片预览；异步任务，预充值按量计费。
+- **[Kunavo](https://kunavo.com/zh/docs/images)** — 通过付费图像编辑 API 为已有商品图更换背景，只有支持局部重绘的模型才能用蒙版指定编辑区域。
+- **[MartLLM](https://martllm.com/docs/mcp)** — 托管图像、视频与音乐模型的 MCP 服务与 OpenAI 兼容接口，`studio_import_brand` 可读取商品页或店铺页，返回名称、价格、描述与最多 12 个商品的图片，用于生成品牌素材；调用前可报价并设上限拒绝超预算任务。异步任务，无免费额度，模型由第三方卖家提供。
 
 ## 通用生图模型
 
@@ -104,6 +136,7 @@
 - **[文心一格](https://yige.baidu.com/)** — 百度生图模型,中文场景适配好。
 - **[Stable Diffusion](https://github.com/Stability-AI/stablediffusion)** — 开源模型,可本地部署与深度定制,需技术能力。
 - **[Pixonara](https://pixonara.com)** — 浏览器端 AI 生图与生视频工具,附带可浏览的提示词库,可参考提示词写法,偏通用创作而非电商专用工作流。
+- **[Clout](https://tryclout.ai/)** — 浏览器端 AI 角色、图片与视频创作套件，可用于品牌和社交内容构思；不是专用商品套图工作流。
 
 ---
 
