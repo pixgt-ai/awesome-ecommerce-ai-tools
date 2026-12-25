@@ -90,6 +90,7 @@ Generating ready-to-publish short videos from images or product listings.
 - **[makeaicreator](https://makeaicreator.com/)** — Designs a consistent AI influencer from a plain-language brief, then generates face-locked photos, voiceover clips, and product-in-hand scenes for listings and paid social.
 - **[RemakeThat](https://remakethat.com/)** — Paste a link to a proven TikTok/Facebook video and get an original script plus a faceless short-form selling clip; takes a video link as input rather than a product photo, suited to testing affiliate picks.
 - **[Vidmoat](https://vidmoat.com/tools/product-link-to-video-ad)** — Hosted AI video editor: paste a product link or upload footage, describe the ad in plain English, then review and adjust the cut on a multi-track timeline before rendering. Free plan available; higher export quality and volume on paid plans.
+- **[AdsTurbo](https://adsturbo.ai/)** — AI video ad generator for cross-border sellers and performance teams: enter a product link or reference ad to produce ready-to-run short video ads with AI UGC actors, reference-ad remixing (Ad Clone / Video Mashup), and multilingual lip-sync dubbing, alongside product image generation and virtual try-on. Free trial credits for new users.
 
 ## Basic Image Processing
 

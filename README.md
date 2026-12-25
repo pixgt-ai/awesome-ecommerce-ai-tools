@@ -94,6 +94,7 @@
 - **[makeaicreator](https://makeaicreator.com/)** — 一句话描述生成形象统一的 AI 达人,再生成同脸商品图、口播短视频与产品出镜场景,用于商品页与投流素材。
 - **[RemakeThat](https://remakethat.com/)** — 输入一条爆款 TikTok/Facebook 视频链接,AI 写出原创脚本并生成真人不出镜的带货短视频;输入是视频链接而非商品图,适合拿来测试 affiliate 选品。
 - **[Vidmoat](https://vidmoat.com/tools/product-link-to-video-ad)** — 托管式 AI 视频编辑器：粘贴商品链接或上传素材、用自然语言描述需求后生成竖版广告分镜与初剪，可在多轨时间线上手动调整后导出；提供免费方案，更高导出画质与用量需付费套餐。
+- **[AdsTurbo](https://adsturbo.ai/)** — 面向跨境卖家和投放团队的 AI 视频广告工具，支持输入商品链接或参考广告生成可投放短视频，具备 AI UGC 数字人出镜、复刻参考广告结构（Ad Clone / Video Mashup）及多语言配音口型同步，同时提供商品图生成与虚拟试穿；新用户提供免费试用额度。
 
 ## 基础图片处理
 
