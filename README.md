@@ -95,6 +95,7 @@
 - **[RemakeThat](https://remakethat.com/)** — 输入一条爆款 TikTok/Facebook 视频链接,AI 写出原创脚本并生成真人不出镜的带货短视频;输入是视频链接而非商品图,适合拿来测试 affiliate 选品。
 - **[Vidmoat](https://vidmoat.com/tools/product-link-to-video-ad)** — 托管式 AI 视频编辑器：粘贴商品链接或上传素材、用自然语言描述需求后生成竖版广告分镜与初剪，可在多轨时间线上手动调整后导出；提供免费方案，更高导出画质与用量需付费套餐。
 - **[AdsTurbo](https://adsturbo.ai/)** — 面向跨境卖家和投放团队的 AI 视频广告工具，支持输入商品链接或参考广告生成可投放短视频，具备 AI UGC 数字人出镜、复刻参考广告结构（Ad Clone / Video Mashup）及多语言配音口型同步，同时提供商品图生成与虚拟试穿；新用户提供免费试用额度。
+- **[aivd.ai](https://aivd.ai/zh)** — 多模型 AI 图生视频与文生视频工作台，集成 Kling 3.0、Sora 2、Veo 3.1、Hailuo 2.3、Seedance 2.0、Wan 2.6 与 Vidu Q3，可上传商品实拍图生成带货短视频并在同一界面切换不同模型；提供一次性积分包（支持银行卡、Apple/Google Pay、支付宝与微信支付），另附免鉴权只读远程 MCP 服务（`https://aivd.ai/api/mcp`）用于模型对比与积分预估；侧重基于上传商品素材成片，不直接抓取电商平台商品链接。
 
 ## 基础图片处理
 
