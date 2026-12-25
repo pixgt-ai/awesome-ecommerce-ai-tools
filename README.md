@@ -92,6 +92,7 @@
 - **[Everygen](https://everygen.ai/ai-ugc-ads)** — 上传商品图或粘贴商品链接,选一位 AI 数字人,生成手持商品口播的 9:16 UGC 风格带货广告;也可通过 MCP 服务器在 Claude 和 ChatGPT 中使用。付费使用。
 - **[Bonega.ai](https://bonega.ai/en/lp/image-to-video)** — 用一张商品照片和文字提示生成 16:9 或 9:16 短视频,也可续写已有的视频片段。生成的视频没有声音,不提供数字人口播,也不支持通过商品链接导入;包装上的小字需逐条检查。付费使用,提供一次性点数包。
 - **[makeaicreator](https://makeaicreator.com/)** — 一句话描述生成形象统一的 AI 达人,再生成同脸商品图、口播短视频与产品出镜场景,用于商品页与投流素材。
+- **[RemakeThat](https://remakethat.com/)** — 输入一条爆款 TikTok/Facebook 视频链接,AI 写出原创脚本并生成真人不出镜的带货短视频;输入是视频链接而非商品图,适合拿来测试 affiliate 选品。
 
 ## 基础图片处理
 

@@ -88,6 +88,7 @@ Generating ready-to-publish short videos from images or product listings.
 - **[Everygen](https://everygen.ai/ai-ugc-ads)** — Upload a product photo or paste its link, pick an AI actor, and get a 9:16 UGC-style ad where the actor holds the product and talks to camera. Also works through an MCP server in Claude and ChatGPT. Paid.
 - **[Bonega.ai](https://bonega.ai/en/lp/image-to-video)** — Turns a product photo into a short 16:9 or 9:16 clip from a written prompt, and extends a clip you already have. Clips are silent, with no AI presenter and no import from a product link; fine label text should be checked in every take. Paid, with one-time credit packs.
 - **[makeaicreator](https://makeaicreator.com/)** — Designs a consistent AI influencer from a plain-language brief, then generates face-locked photos, voiceover clips, and product-in-hand scenes for listings and paid social.
+- **[RemakeThat](https://remakethat.com/)** — Paste a link to a proven TikTok/Facebook video and get an original script plus a faceless short-form selling clip; takes a video link as input rather than a product photo, suited to testing affiliate picks.
 
 ## Basic Image Processing
 
