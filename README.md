@@ -129,6 +129,7 @@
 - **[Giky API](https://gikyapi.com/)** — 文生视频和图生视频的托管 REST API，可将商品图或文字提示转成短片预览；异步任务，预充值按量计费。
 - **[Kunavo](https://kunavo.com/zh/docs/images)** — 通过付费图像编辑 API 为已有商品图更换背景，只有支持局部重绘的模型才能用蒙版指定编辑区域。
 - **[MartLLM](https://martllm.com/docs/mcp)** — 托管图像、视频与音乐模型的 MCP 服务与 OpenAI 兼容接口，`studio_import_brand` 可读取商品页或店铺页，返回名称、价格、描述与最多 12 个商品的图片，用于生成品牌素材；调用前可报价并设上限拒绝超预算任务。异步任务，无免费额度，模型由第三方卖家提供。
+- **[HRES API](https://api.hresyurii.com/docs)** — 电商商品图批处理 API，提供与 remove.bg 兼容的接口（`/v1.0/removebg`）及 v2 批量接口，同一个密钥可生成纯白底图、亚马逊主图、4K 放大、商品场景图与模特试穿等；按张扣点数计费，新密钥提供测试额度。需要先有一张商品实拍图，生成的场景图与编辑结果上架前需人工核对。
 
 ## 通用生图模型
 

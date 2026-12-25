@@ -124,6 +124,7 @@ For batch workloads and integration into your own systems.
 - **[Giky API](https://gikyapi.com/)** — Hosted REST API for turning product photos or prompts into short video previews, with asynchronous jobs and prepaid usage pricing.
 - **[Kunavo](https://kunavo.com/docs/images)** — Paid image editing API for changing the background of a product photo. Only models with inpainting support accept a mask to select the area to edit.
 - **[MartLLM](https://martllm.com/docs/mcp)** — Hosted MCP server and OpenAI-compatible API over image, video and music models; `studio_import_brand` reads a product or store page into name, price, description and up to 12 product images for brand assets, and a quote call can refuse a job that breaks a spend ceiling. Asynchronous jobs, no free tier, models supplied by third-party sellers.
+- **[HRES API](https://api.hresyurii.com/docs)** — Batch product photo API with a remove.bg-compatible endpoint (`/v1.0/removebg`) and v2 batch operations; the same key covers pure white backgrounds, Amazon main images, 4K upscales, product scenes, and virtual try-on. Credit-based pay-per-image billing with starter test credits. Requires a real product photo as input; review generated scenes and edits before listing.
 
 ## General-purpose Image Models
 
