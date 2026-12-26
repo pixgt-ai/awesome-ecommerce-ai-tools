@@ -44,6 +44,7 @@ Turn a white-background or raw shot into platform-compliant hero and detail imag
 - **[Imagera](https://imagera.ai/image/product-photography)** — Turns one product photo into studio, lifestyle, poster and marketplace images that keep the product exact, and can turn them into short product videos; paid subscription.
 - **[白底工坊 (White-background Studio)](https://aishushu.com/tu)** — Upload one product photo to get a set of three images: one white-background image and two lifestyle scene images of the same product. Prepaid credits, paid by WeChat Pay (QR code). AI-generated images may differ from the real product, so check them before listing.
 - **[Image2-6.app](https://image2-6.app/)** — AI image generator and product-photo editor built on GPT Image 2.6: edits with multiple reference images, swaps backgrounds while keeping label text legible, and includes free no-login browser image tools; review generated details before listing.
+- **[SellVivid](https://sellvivid.com/ai-product-photos)** — Turns a product photo into white-background, lifestyle, feature and size images and short product videos; includes a separate free image-requirements checker, and generated details and marketplace compliance still need manual review.
 
 ## Scene Generation & Background Replacement
 
