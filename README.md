@@ -46,6 +46,7 @@
 - **[白底工坊](https://aishushu.com/tu)** — 上传一张商品照片，生成一套 3 张图：1 张白底图 + 2 张同一商品的生活场景图，按积分预付、用微信扫码付款；生成图可能与实物不完全一致，上架前需自行核对。
 - **[Image2-6.app](https://image2-6.app/)** — 基于 OpenAI GPT Image 2.6 的 AI 生图与商品图编辑工作台，支持多张参考图编辑、替换背景并保持标签文字清晰，另提供免登录的本地图片小工具；生成结果上架前建议人工核对细节。
 - **[SellVivid](https://sellvivid.com/ai-product-photos)** — 从一张商品照片生成白底主图、生活场景图、卖点图和尺寸图，并支持短商品视频；另有免费图片规格检查工具，生成的实物细节和平台合规性仍需人工核对。
+- **[Veida AI](https://veida.ai/)** — 图像专用多模型 AI 生图与修图工作台，支持 GPT Image 2.5/2.6、Nano Banana 3、Seedream 5.5 等 14 个模型批量出图、背景替换与精修；提供免绑卡 Google 登录的 Veida AI Image v1 无限生成，以及 Basic ($14.99/月起) 至 Max 的包月无积分计数商用方案（无水印、最高 4K），并开放远程 Streamable HTTP MCP 与 OpenAI 兼容 API。生成商品图上架前建议人工核对细节。
 
 ## 场景图与背景替换
 
