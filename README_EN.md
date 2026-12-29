@@ -58,6 +58,7 @@ Placing a cut-out product into a realistic setting — the most mature capabilit
 - **[Claid.ai](https://claid.ai/)** — Image enhancement and scene generation API aimed at marketplaces and high-volume sellers.
 
 - **[Vidney](https://vidney.ai/photo-effects/ai-product-photo)**: Generates product images from one uploaded photo with five studio and lifestyle scene presets; fine label text and logos need review before publication.
+- **[ImgAI](https://imgai.ai/scenarios/product-shot)** — Sellers can upload one product photo and describe a new setting to generate a scene, then check the packaging text and logo against the original before publishing.
 
 ## Virtual Try-On & Apparel
 

@@ -61,6 +61,7 @@
 - **[AdVariq](https://advariq.com/)** — AI 广告创意与商品视觉生成工具，支持爆款广告复刻、商品图智能编辑与场景背景替换。
 
 - **[Vidney](https://vidney.ai/photo-effects/ai-product-photo)**：上传一张商品照，选择白底、木桌、大理石、户外或节日礼盒场景生成商品图；发布前需人工核对标签细字和标志。
+- **[ImgAI](https://imgai.ai/scenarios/product-shot)** — 上传一张商品实拍图，描述想要的陈列环境即可生成场景图，上架前需对照原图核对包装文字和标志。
 
 ## 模特试穿与服装展示
 
