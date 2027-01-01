@@ -151,7 +151,7 @@ Check size charts against actual measurements or the supplier’s specifications
 
 ## Comparison by Use Case
 
-The PixGT team maintains this list and includes its own product. The table gives examples in no particular order.
+The table gives examples in no particular order.
 
 | Task | Examples | What to check |
 |---|---|---|
