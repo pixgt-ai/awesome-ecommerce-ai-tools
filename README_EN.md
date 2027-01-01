@@ -21,7 +21,7 @@ Browse by category or compare tools by task in the table at the end.
 
 ## 1. Product Image Generation
 
-One photo on white can yield a hero shot and several listing images. Use a [layout template](#7-general-design-platforms) to combine them into a single long graphic.
+One photo on white can yield a hero shot and several listing images.
 
 - **[PixGT](https://www.pixgt.com/#smart-gen)** — Creates hero, feature, lifestyle, in-hand and detail shots from one photo on white, with marketplace sizing and multilingual copy.
 - **[Meitu Design Studio](https://www.designkit.com/)** — Creates product image sets, listing graphics and posters.
