@@ -64,7 +64,7 @@
 ### 3.3 模特替换与姿势调整
 
 - **[Pic Copilot](https://www.piccopilot.com/)** — 在已有上身照中[替换模特](https://www.piccopilot.com/tools/ai-model-swap)，展示同款服装。
-- **[PixGT（流光AI）](https://www.pixgt.cn/solutions/ai-model-replacement/)** — 可保留姿势更换模特，也可保留同一模特调整动作。
+- **[PixGT（流光AI）](https://www.pixgt.cn/solutions/ai-model-replacement/)** — 上传一张模特上身照，可从模特库中挑选适合目标市场的形象，一键替换模特，同时保留原图的服装、姿势和构图。也可以保留同一位模特，生成不同姿势和角度的展示图，比如用正面照展示肩线，用侧身照展示腰线和下摆。
 
 ## 4. 配饰展示与顾客在线预览
 
