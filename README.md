@@ -75,7 +75,7 @@
 
 ### 5.1 商品图转视频
 
-- **[PixGT（流光AI）](https://www.pixgt.cn/#video-gen)** — 将商品图或模特上身图做成 TikTok 竖屏带货、种草或服装试穿视频，支持自动分镜和口播。
+- **[PixGT（流光AI）](https://www.pixgt.cn/#video-gen)** — 上传商品图或模特上身图，无需写提示词，即可一键生成 TikTok 竖屏带货、种草或服装试穿视频，支持自动分镜和口播。
 - **[即梦 AI](https://jimeng.jianying.com/)** — 将静态商品图做成特写或运镜片段。
 - **[RefVid](https://refvid.com)** — 用参考图保持多镜头中的商品或人物一致，按点数计费。
 - **[Magic Hour](https://magichour.ai/products/image-to-video)** — 支持图生视频、口型同步和批量 API，按点数计费。

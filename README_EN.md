@@ -75,7 +75,7 @@ Check size charts against actual measurements or the supplier’s specifications
 
 ### 5.1 Product Photos to Video
 
-- **[PixGT](https://www.pixgt.com/#video-gen)** — Turns product and on-model photos into vertical TikTok demos, social clips and try-on videos with optional storyboards and narration.
+- **[PixGT](https://www.pixgt.com/#video-gen)** — Turn a product or on-model photo into a vertical TikTok demo, social clip or try-on video in one click, with no prompt required and optional AI-generated storyboards and voiceovers.
 - **[Jimeng AI](https://jimeng.jianying.com/)** — Animates product stills with close-ups and camera moves.
 - **[RefVid](https://refvid.com)** — Uses reference images for consistency across shots. Credit-based.
 - **[Magic Hour](https://magichour.ai/products/image-to-video)** — Animates photos with lip sync and batch API access. Credit-based.
