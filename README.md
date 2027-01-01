@@ -57,7 +57,7 @@
 
 - **[WeShop 唯象](https://www.weshop.com/)** — 用 AI 模特展示服装上身效果。
 - **[绘蛙 AI](https://www.ihuiwa.com/workspace/ai-image/flat-lay)** — 可选模特、姿势和场景，支持单件或多件搭配。
-- **[PixGT（流光AI）](https://www.pixgt.cn/solutions/ai-clothing-try-on/)** — 用一张平铺图或挂拍图生成模特试穿图，展示服装版型。
+- **[PixGT（流光AI）](https://www.pixgt.cn/solutions/ai-clothing-try-on/)** — 上传一张服装平铺图或挂拍图后，可让 AI 自动匹配模特，也可从丰富的模特库中挑选符合店铺风格的模特，生成展示服装版型和上身效果的试穿图。
 - **[TinTin](https://tintin-x.com/)** — 平铺、挂拍或人台照可生成上身图和短视频，需核对蕾丝等细节。
 - **[Pixmint](https://pixmint.ai/fashion)** — 支持跨款复用同一张模特参考照。
 
