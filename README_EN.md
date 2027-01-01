@@ -57,7 +57,7 @@ Check size charts against actual measurements or the supplier’s specifications
 
 - **[WeShop](https://www.weshop.com/)** — Creates on-model photos for clothing listings.
 - **[Huiwa (绘蛙)](https://www.ihuiwa.com/workspace/ai-image/flat-lay)** — Lets you choose a model, pose and setting for one item or an outfit.
-- **[PixGT](https://www.pixgt.com/solutions/ai-clothing-try-on/)** — Upload a single flat lay or hanger photo and let PixGT automatically match the garment to an AI model, or pick a model that suits your brand from its extensive library to show how the garment looks when worn.
+- **[PixGT](https://www.pixgt.com/solutions/ai-clothing-try-on/)** — Upload a flat lay or a photo of the garment on a hanger to generate an image of a model wearing it. Let PixGT match the garment to a model automatically, or choose one that fits your brand from the model library.
 - **[TinTin](https://tintin-x.com/)** — Makes on-model photos and clips from flat lays, hanger or mannequin shots. Check lace details.
 - **[Pixmint](https://pixmint.ai/fashion)** — Reuses one model reference across garment styles.
 
