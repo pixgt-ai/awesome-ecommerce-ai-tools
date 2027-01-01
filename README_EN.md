@@ -46,6 +46,8 @@ Turn a white-background or raw shot into platform-compliant hero and detail imag
 - **[Image2-6.app](https://image2-6.app/)** — AI image generator and product-photo editor built on GPT Image 2.6: edits with multiple reference images, swaps backgrounds while keeping label text legible, and includes free no-login browser image tools; review generated details before listing.
 - **[SellVivid](https://sellvivid.com/ai-product-photos)** — Turns a product photo into white-background, lifestyle, feature and size images and short product videos; includes a separate free image-requirements checker, and generated details and marketplace compliance still need manual review.
 
+- **[Rewarx Studio](https://www.rewarx.com/)** — 4K AI product photography and short-form video studio for e-commerce sellers (pure-white cutouts, lifestyle scenes, virtual try-on, packaging mockups, and Remote MCP), plus 47 free zero-login browser-local compliance and margin tools; review generated details and marketplace compliance before listing.
+
 ## Scene Generation & Background Replacement
 
 Placing a cut-out product into a realistic setting — the most mature capability in this space.
