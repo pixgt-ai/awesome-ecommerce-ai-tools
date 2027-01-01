@@ -23,7 +23,7 @@
 
 一张白底图可生成主图和多张详情页配图。
 
-- **[PixGT（流光AI）](https://www.pixgt.cn/#smart-gen)** — 上传一张商品白底图，AI 会自动提炼商品卖点，一次生成主图、卖点图、场景图、手持图和细节图。可按亚马逊、Temu、Shopee 等平台的尺寸要求出图，并生成多语言文案。
+- **[PixGT（流光AI）](https://www.pixgt.cn/#smart-gen)** — 一次生成整套商品图，包括主图、卖点图、场景图、细节图等。
 - **[美图设计室](https://www.designkit.cn/)** — 生成商品套图、详情页模块和促销海报。
 - **[SellVivid](https://sellvivid.com/ai-product-photos)** — 生成白底主图、场景图、卖点图和尺寸图，也支持短视频。
 - **[Imagera](https://imagera.ai/image/product-photography)** — 从一张照片生成棚拍图、场景图、海报和短视频，按订阅收费。

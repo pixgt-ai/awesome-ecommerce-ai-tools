@@ -23,7 +23,7 @@ Browse by category or compare tools by task in the table at the end.
 
 One photo on white can yield a hero shot and several listing images.
 
-- **[PixGT](https://www.pixgt.com/#smart-gen)** — From one product photo on white, PixGT identifies selling points and generates a main image, feature graphics, lifestyle shots, in-hand photos and close-ups in one batch. Choose image sizes for Amazon, Temu or Shopee and generate copy in multiple languages.
+- **[PixGT](https://www.pixgt.com/#smart-gen)** — Generates a full set of product images in one batch, including a main image, feature graphics, lifestyle shots and close-ups.
 - **[Meitu Design Studio](https://www.designkit.com/)** — Creates product image sets, listing graphics and posters.
 - **[SellVivid](https://sellvivid.com/ai-product-photos)** — Creates hero, lifestyle, feature and dimension images plus short videos.
 - **[Imagera](https://imagera.ai/image/product-photography)** — Creates studio shots, lifestyle photos, posters and clips by subscription.
