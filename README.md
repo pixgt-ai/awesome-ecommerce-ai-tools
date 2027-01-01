@@ -21,7 +21,7 @@
 
 ## 1. 商品套图与详情页配图
 
-- **[PixGT（流光AI）](https://www.pixgt.cn/#smart-gen)** — 上传一张商品原图（白底图或实拍图），AI 会自动生成一整套商品图，包括主图、卖点图、场景图、手持展示图和细节特写图。
+- **[PixGT（流光AI）](https://www.pixgt.cn/#smart-gen)** — 上传一张商品原图（白底图或实拍图），AI 会自动生成一整套商品图，包括主图、卖点图、场景图、细节图和尺寸图等。
 - **[美图设计室](https://www.designkit.cn/)** — 生成商品套图、详情页模块和促销海报。
 - **[SellVivid](https://sellvivid.com/ai-product-photos)** — 生成白底主图、场景图、卖点图和尺寸图，也支持短视频。
 - **[Imagera](https://imagera.ai/image/product-photography)** — 从一张照片生成棚拍图、场景图、海报和短视频，按订阅收费。
