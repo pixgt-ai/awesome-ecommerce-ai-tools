@@ -23,7 +23,7 @@
 
 一张白底图可生成主图和多张详情页配图。
 
-- **[PixGT（流光AI）](https://www.pixgt.cn/#smart-gen)** — 一张白底图生成主图、卖点图、场景图、手持图和细节图，支持多平台尺寸和多语言文案。
+- **[PixGT（流光AI）](https://www.pixgt.cn/#smart-gen)** — 上传一张商品白底图，AI 会自动提炼商品卖点，一次生成主图、卖点图、场景图、手持图和细节图。可按亚马逊、Temu、Shopee 等平台的尺寸要求出图，并生成多语言文案。
 - **[美图设计室](https://www.designkit.cn/)** — 生成商品套图、详情页模块和促销海报。
 - **[SellVivid](https://sellvivid.com/ai-product-photos)** — 生成白底主图、场景图、卖点图和尺寸图，也支持短视频。
 - **[Imagera](https://imagera.ai/image/product-photography)** — 从一张照片生成棚拍图、场景图、海报和短视频，按订阅收费。
@@ -36,7 +36,7 @@
 
 - **[Photoroom](https://www.photoroom.com/)** — 在手机上抠图并用 AI 更换背景。
 - **[Pebblely](https://pebblely.com/)** — 用预设场景快速切换陈列方式。
-- **[PixGT（流光AI）](https://www.pixgt.cn/articles/white-background-product-to-scene-image/)** — 白底图可生成多种光照和背景的场景图，也可用作视频首帧。
+- **[PixGT（流光AI）](https://www.pixgt.cn/tools/product-scene/)** — 上传一张商品白底图，可选择原木桌面、浴室台面等预设场景，也可在工作台上传场景参考图。AI 会根据新场景的光线调整阴影和反光，生成的图片可用于商品详情页或视频首帧。
 - **[Flair AI](https://flair.ai/)** — 可自定义构图和道具摆放。
 - **[Mokker AI](https://mokker.ai/)** — 给实拍商品照添加棚拍背景。
 - **[Vidney](https://vidney.ai/photo-effects/ai-product-photo)** — 提供桌面、户外和节日礼盒等预设场景。
@@ -48,7 +48,7 @@
 
 ### 3.1 服装套图
 
-- **[PixGT（流光AI）](https://www.pixgt.cn/solutions/ai-apparel-suite/)** — 从平铺图或挂拍图生成整套服装详情图，含同一模特的上身图、场景图、面料细节图和尺码表。
+- **[PixGT（流光AI）](https://www.pixgt.cn/solutions/ai-apparel-suite/)** — 上传一张服装平铺图或挂拍图，即可一键生成同一位模特的棚拍主图、外景上身图和镜前自拍。整套服装详情图还可展示同款的不同配色，用特写呈现领口、袖口和面料纹理，并配上多语言尺码表。
 - **[美图设计室](https://www.designkit.cn/ai-try-on)** — 用服饰和鞋包照片生成多姿势、多角度、多场景的穿搭套图。
 
 [针织衫套图示例](https://blog.pixgt.cn/posts/ai-apparel-suite-flatlay-to-full-set/) · 尺码表请按实测数据或工艺单核对。

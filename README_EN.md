@@ -23,7 +23,7 @@ Browse by category or compare tools by task in the table at the end.
 
 One photo on white can yield a hero shot and several listing images.
 
-- **[PixGT](https://www.pixgt.com/#smart-gen)** — Creates hero, feature, lifestyle, in-hand and detail shots from one photo on white, with marketplace sizing and multilingual copy.
+- **[PixGT](https://www.pixgt.com/#smart-gen)** — From one product photo on white, PixGT identifies selling points and generates a main image, feature graphics, lifestyle shots, in-hand photos and close-ups in one batch. Choose image sizes for Amazon, Temu or Shopee and generate copy in multiple languages.
 - **[Meitu Design Studio](https://www.designkit.com/)** — Creates product image sets, listing graphics and posters.
 - **[SellVivid](https://sellvivid.com/ai-product-photos)** — Creates hero, lifestyle, feature and dimension images plus short videos.
 - **[Imagera](https://imagera.ai/image/product-photography)** — Creates studio shots, lifestyle photos, posters and clips by subscription.
@@ -36,7 +36,7 @@ One photo on white can yield a hero shot and several listing images.
 
 - **[Photoroom](https://www.photoroom.com/)** — Offers mobile cutouts and AI backgrounds.
 - **[Pebblely](https://pebblely.com/)** — Applies preset scenes to product photos.
-- **[PixGT](https://www.pixgt.com/articles/white-background-product-to-scene-image/)** — Turns photos on white into lifestyle scenes for listings or video openings.
+- **[PixGT](https://www.pixgt.com/tools/product-scene/)** — Place a product photographed on white in a preset scene, such as a wooden desk or bathroom counter, or supply a reference photo in the full workspace. PixGT adjusts shadows and reflections to match the scene for a listing photo or a video’s first frame.
 - **[Flair AI](https://flair.ai/)** — Lets you control composition and prop placement.
 - **[Mokker AI](https://mokker.ai/)** — Adds studio backgrounds to product photos.
 - **[Vidney](https://vidney.ai/photo-effects/ai-product-photo)** — Offers tabletop, outdoor and seasonal gift scenes.
@@ -48,7 +48,7 @@ One photo on white can yield a hero shot and several listing images.
 
 ### 3.1 Apparel Image Sets
 
-- **[PixGT](https://www.pixgt.com/solutions/ai-apparel-suite/)** — Turns a flat lay or hanger shot into studio and lifestyle shots of one model, fabric details and a size chart.
+- **[PixGT](https://www.pixgt.com/solutions/ai-apparel-suite/)** — Turn one flat lay or hanger photo into a full set of listing images featuring the same model in studio shots, outdoor photos and mirror selfies. The set can also include color variants, close-ups of the neckline, cuffs and fabric texture, and a multilingual size chart.
 - **[Meitu Design Studio](https://www.designkit.cn/ai-try-on)** — Shows clothing, shoes and bags across poses, angles and settings.
 
 Check size charts against actual measurements or the supplier’s specifications.
@@ -64,7 +64,7 @@ Check size charts against actual measurements or the supplier’s specifications
 ### 3.3 Model and Pose Changes
 
 - **[Pic Copilot](https://www.piccopilot.com/)** — [Swaps models](https://www.piccopilot.com/tools/ai-model-swap) in an existing garment photo.
-- **[PixGT](https://www.pixgt.com/solutions/ai-model-replacement/)** — Changes the model while keeping the pose, or changes the pose of the same model.
+- **[PixGT](https://www.pixgt.com/solutions/ai-model-replacement/)** — In an existing photo, swap in a model from the library who suits your target market while keeping the garment, pose and framing. Or keep the same model and change the pose to show the shoulders from the front or the waistline and hem from the side.
 
 ## 4. Accessories and Shopper Previews
 
