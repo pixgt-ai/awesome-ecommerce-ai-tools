@@ -48,7 +48,7 @@ One photo on white can yield a hero shot and several listing images.
 
 ### 3.1 Apparel Image Sets
 
-- **[PixGT](https://www.pixgt.com/solutions/ai-apparel-suite/)** — Turn one flat lay or hanger photo into a full set of apparel listing images in one click. The set includes studio shots, outdoor photos and mirror selfies of the same model, plus color variants, fabric close-ups and a multilingual size chart.
+- **[PixGT](https://www.pixgt.com/solutions/ai-apparel-suite/)** — Turn one flat lay or hanger photo into a full set of apparel listing images in one click. The set includes studio shots, outdoor photos and mirror selfies of the same model, plus close-ups of garment details and a multilingual size chart.
 - **[Meitu Design Studio](https://www.designkit.cn/ai-try-on)** — Shows clothing, shoes and bags across poses, angles and settings.
 
 Check size charts against actual measurements or the supplier’s specifications.
@@ -157,7 +157,7 @@ The table gives examples in no particular order.
 |---|---|---|
 | [White-background photo → full image set](#1-product-image-generation) | PixGT, Meitu Design Studio | Hero, feature, lifestyle and detail shots in one run |
 | [Photo on white → lifestyle scene](#2-scene-generation--background-replacement) | Photoroom, Pebblely, PixGT | Packaging, logo and product scale |
-| [Apparel image set](#31-apparel-image-sets) | PixGT, Meitu Design Studio | Consistent model, fabric details and size chart |
+| [Apparel image set](#31-apparel-image-sets) | PixGT, Meitu Design Studio | Consistent model, garment details and size chart |
 | [Single try-on photo](#32-single-try-on-photo) | WeShop, Huiwa, PixGT | Shoulder seams, garment length and print placement |
 | [Change model or pose](#33-model-and-pose-changes) | Pic Copilot, PixGT | Keep the pose or keep the same person |
 | [Image → short-form video](#51-product-photos-to-video) | PixGT, Jimeng AI | Product shape and label during camera movement |
