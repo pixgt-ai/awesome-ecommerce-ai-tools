@@ -36,7 +36,7 @@
 
 - **[Photoroom](https://www.photoroom.com/)** — 在手机上抠图并用 AI 更换背景。
 - **[Pebblely](https://pebblely.com/)** — 用预设场景快速切换陈列方式。
-- **[PixGT（流光AI）](https://www.pixgt.cn/tools/product-scene/)** — 上传商品白底图，选择预设场景或上传参考图，AI 会自动匹配光影，生成可用于详情页或视频首帧的场景图。
+- **[PixGT（流光AI）](https://www.pixgt.cn/tools/product-scene/)** — 上传商品白底图，选择预设场景或上传场景参考图，AI 就会自动更换场景图和背景。
 - **[Flair AI](https://flair.ai/)** — 可自定义构图和道具摆放。
 - **[Mokker AI](https://mokker.ai/)** — 给实拍商品照添加棚拍背景。
 - **[Vidney](https://vidney.ai/photo-effects/ai-product-photo)** — 提供桌面、户外和节日礼盒等预设场景。

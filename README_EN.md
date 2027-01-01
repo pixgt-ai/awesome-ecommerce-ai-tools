@@ -36,7 +36,7 @@ One photo on white can yield a hero shot and several listing images.
 
 - **[Photoroom](https://www.photoroom.com/)** — Offers mobile cutouts and AI backgrounds.
 - **[Pebblely](https://pebblely.com/)** — Applies preset scenes to product photos.
-- **[PixGT](https://www.pixgt.com/tools/product-scene/)** — Choose a preset or upload a reference image to replace a product photo’s white background. PixGT matches the lighting and shadows for a listing image or a video’s opening frame.
+- **[PixGT](https://www.pixgt.com/tools/product-scene/)** — Upload a product photo on white, then choose a preset scene or upload a reference image. AI automatically replaces the scene and background.
 - **[Flair AI](https://flair.ai/)** — Lets you control composition and prop placement.
 - **[Mokker AI](https://mokker.ai/)** — Adds studio backgrounds to product photos.
 - **[Vidney](https://vidney.ai/photo-effects/ai-product-photo)** — Offers tabletop, outdoor and seasonal gift scenes.
