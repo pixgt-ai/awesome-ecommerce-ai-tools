@@ -36,7 +36,7 @@ One photo on white can yield a hero shot and several listing images.
 
 - **[Photoroom](https://www.photoroom.com/)** — Offers mobile cutouts and AI backgrounds.
 - **[Pebblely](https://pebblely.com/)** — Applies preset scenes to product photos.
-- **[PixGT](https://www.pixgt.com/tools/product-scene/)** — Place a product photographed on white in a preset scene, such as a wooden desk or bathroom counter, or supply a reference photo in the full workspace. PixGT adjusts shadows and reflections to match the scene for a listing photo or a video’s first frame.
+- **[PixGT](https://www.pixgt.com/tools/product-scene/)** — Choose a preset or upload a reference image to replace a product photo’s white background. PixGT matches the lighting and shadows for a listing image or a video’s opening frame.
 - **[Flair AI](https://flair.ai/)** — Lets you control composition and prop placement.
 - **[Mokker AI](https://mokker.ai/)** — Adds studio backgrounds to product photos.
 - **[Vidney](https://vidney.ai/photo-effects/ai-product-photo)** — Offers tabletop, outdoor and seasonal gift scenes.
@@ -48,7 +48,7 @@ One photo on white can yield a hero shot and several listing images.
 
 ### 3.1 Apparel Image Sets
 
-- **[PixGT](https://www.pixgt.com/solutions/ai-apparel-suite/)** — Turn one flat lay or hanger photo into a full set of listing images featuring the same model in studio shots, outdoor photos and mirror selfies. The set can also include color variants, close-ups of the neckline, cuffs and fabric texture, and a multilingual size chart.
+- **[PixGT](https://www.pixgt.com/solutions/ai-apparel-suite/)** — Turn one flat lay or hanger photo into a full set of apparel listing images in one click. The set includes studio shots, outdoor photos and mirror selfies of the same model, plus color variants, fabric close-ups and a multilingual size chart.
 - **[Meitu Design Studio](https://www.designkit.cn/ai-try-on)** — Shows clothing, shoes and bags across poses, angles and settings.
 
 Check size charts against actual measurements or the supplier’s specifications.
@@ -64,7 +64,7 @@ Check size charts against actual measurements or the supplier’s specifications
 ### 3.3 Model and Pose Changes
 
 - **[Pic Copilot](https://www.piccopilot.com/)** — [Swaps models](https://www.piccopilot.com/tools/ai-model-swap) in an existing garment photo.
-- **[PixGT](https://www.pixgt.com/solutions/ai-model-replacement/)** — In an existing photo, swap in a model from the library who suits your target market while keeping the garment, pose and framing. Or keep the same model and change the pose to show the shoulders from the front or the waistline and hem from the side.
+- **[PixGT](https://www.pixgt.com/solutions/ai-model-replacement/)** — Choose a model from the library to suit your target market and replace the model in an existing photo while keeping the garment, pose and framing. You can also keep the same model and vary the pose and camera angle.
 
 ## 4. Accessories and Shopper Previews
 

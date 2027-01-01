@@ -36,7 +36,7 @@
 
 - **[Photoroom](https://www.photoroom.com/)** — 在手机上抠图并用 AI 更换背景。
 - **[Pebblely](https://pebblely.com/)** — 用预设场景快速切换陈列方式。
-- **[PixGT（流光AI）](https://www.pixgt.cn/tools/product-scene/)** — 上传一张商品白底图，可选择原木桌面、浴室台面等预设场景，也可在工作台上传场景参考图。AI 会根据新场景的光线调整阴影和反光，生成的图片可用于商品详情页或视频首帧。
+- **[PixGT（流光AI）](https://www.pixgt.cn/tools/product-scene/)** — 上传商品白底图，选择预设场景或上传参考图，AI 会自动匹配光影，生成可用于详情页或视频首帧的场景图。
 - **[Flair AI](https://flair.ai/)** — 可自定义构图和道具摆放。
 - **[Mokker AI](https://mokker.ai/)** — 给实拍商品照添加棚拍背景。
 - **[Vidney](https://vidney.ai/photo-effects/ai-product-photo)** — 提供桌面、户外和节日礼盒等预设场景。
@@ -48,7 +48,7 @@
 
 ### 3.1 服装套图
 
-- **[PixGT（流光AI）](https://www.pixgt.cn/solutions/ai-apparel-suite/)** — 上传一张服装平铺图或挂拍图，即可一键生成同一位模特的棚拍主图、外景上身图和镜前自拍。整套服装详情图还可展示同款的不同配色，用特写呈现领口、袖口和面料纹理，并配上多语言尺码表。
+- **[PixGT（流光AI）](https://www.pixgt.cn/solutions/ai-apparel-suite/)** — 上传一张平铺图或挂拍图，即可一键生成整套服装详情图，包括同一位模特的棚拍主图、外景上身图和镜前自拍图，以及同款多色图、面料细节图和多语言尺码表。
 - **[美图设计室](https://www.designkit.cn/ai-try-on)** — 用服饰和鞋包照片生成多姿势、多角度、多场景的穿搭套图。
 
 [针织衫套图示例](https://blog.pixgt.cn/posts/ai-apparel-suite-flatlay-to-full-set/) · 尺码表请按实测数据或工艺单核对。
@@ -64,7 +64,7 @@
 ### 3.3 模特替换与姿势调整
 
 - **[Pic Copilot](https://www.piccopilot.com/)** — 在已有上身照中[替换模特](https://www.piccopilot.com/tools/ai-model-swap)，展示同款服装。
-- **[PixGT（流光AI）](https://www.pixgt.cn/solutions/ai-model-replacement/)** — 上传一张模特上身照，可从模特库中挑选适合目标市场的形象，一键替换模特，同时保留原图的服装、姿势和构图。也可以保留同一位模特，生成不同姿势和角度的展示图，比如用正面照展示肩线，用侧身照展示腰线和下摆。
+- **[PixGT（流光AI）](https://www.pixgt.cn/solutions/ai-model-replacement/)** — 上传一张模特上身照，可从模特库中挑选适合目标市场的形象，一键替换模特，同时保留原图的服装、姿势和构图。也可以保留同一位模特，生成不同姿势和角度的展示图。
 
 ## 4. 配饰展示与顾客在线预览
 
