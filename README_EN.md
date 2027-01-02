@@ -81,6 +81,7 @@ Check size charts against actual measurements or the supplier’s specifications
 - **[Wizmade](https://wizmade.si/)** — Offers multiple models for images, videos and effects.
 - **[aivd.ai](https://aivd.ai/)** — Tests multiple video models on one photo with cost estimates and prepaid credits.
 - **[Vizgo](https://vizgo.ai/)** — Creates product videos. Site availability needs verification.
+- **[GenPlenty](https://genplenty.com/)** — Animates a product photo from camera and subject motion prompts, with a credit estimate for each selected resolution.
 
 ### 5.2 Listing Links and Reference Clips
 

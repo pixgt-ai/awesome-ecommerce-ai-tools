@@ -81,6 +81,7 @@
 - **[Wizmade](https://wizmade.si/)** — 可切换模型生成图片、视频和特效片段。
 - **[aivd.ai](https://aivd.ai/zh)** — 用同一商品照切换模型生成视频，支持积分预估，按积分包计费。
 - **[Vizgo](https://vizgo.ai/)** — 用商品素材生成视频，官网可用性待复核。
+- **[GenPlenty](https://genplenty.com/)** — 上传商品图，用文字指定运镜和主体动作，生成前可按分辨率查看预估积分。
 
 ### 5.2 商品链接与参考视频
 
