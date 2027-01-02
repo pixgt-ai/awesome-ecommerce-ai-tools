@@ -107,6 +107,7 @@ Check size charts against actual measurements or the supplier’s specifications
 - **[Canva Background Remover](https://www.canva.com/features/background-remover/)** — Removes backgrounds in the Canva editor.
 - **[Upscayl](https://github.com/upscayl/upscayl)** — An open-source desktop upscaler that works offline.
 - **[TinyTools Background Remover](https://tomaserben.com/free-tools/image-background-remover)** — Makes transparent PNG cutouts locally in the browser.
+- **[remove.ac](https://remove.ac)** — Dual-engine product-photo background removal platform: runs free local batch cutout and brush refinement in the browser with zero source uploads (exports marketplace presets, layered PSD, and ZIP), plus a stateless high-resolution Cloud GPU API and MIT-licensed SDK/CLI/MCP/n8n integrations (cloud billed via pay-as-you-go credits or subscription).
 - **[Reletter](https://aiedittextinimage.com/)** — Edits Chinese and English text. Clean exports and redraws use credits.
 - **[Unblur Image](https://unblurimage.io/)** — Reduces camera shake and focus blur. High-resolution exports cost credits or require a subscription.
 

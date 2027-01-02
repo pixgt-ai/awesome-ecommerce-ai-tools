@@ -106,6 +106,7 @@
 - **[Canva 背景移除](https://www.canva.com/features/background-remover/)** — 抠图后可直接在 Canva 排版。
 - **[Upscayl](https://github.com/upscayl/upscayl)** — 开源桌面工具，可离线放大图片。
 - **[TinyTools Background Remover](https://tomaserben.com/free-tools/image-background-remover)** — 在浏览器本地抠图，导出透明 PNG，无需上传。
+- **[remove.ac](https://remove.ac)** — 双引擎商品图去背景平台：默认在浏览器端本地运行批量抠图与画笔精修（原始图片不上传，支持导出电商平台尺寸模板、分层 PSD 与 ZIP），另提供无状态高分辨率云端 API 及开源 SDK/CLI/MCP/n8n 节点（云端按量积分或订阅计费）。
 - **[Reletter](https://aiedittextinimage.com/)** — 编辑图片中的中英文文字，无水印导出和重绘需积分。
 - **[Unblur Image](https://unblurimage.io/)** — 修复手抖或失焦照片，高清导出需积分或订阅。
 
