@@ -118,6 +118,7 @@ Check size charts against actual measurements or the supplier’s specifications
 - **[Nor Canvas](https://norcanvas.com/)** — Combines text, photos and clips on one canvas.
 - **[Ace Data Cloud Studio](https://studio.acedata.cloud/)** — Edits brand visuals from references. See the [Chinese walkthrough](https://docs.acedata.cloud/zh-Hans/use-cases/branded-ai-business-guide).
 - **[Kleo AI](https://kleooai.com/)** — Creates images, clips and voiceovers in chat with credit estimates.
+- **[TechPack HQ](https://techpackhq.com/)** — Browser-based AI garment flat sketch and factory tech pack studio for indie apparel brands and e-commerce sellers, pairing generated front/back monochrome technical flats with deterministic XS–XXL size grading formulas, editable BOMs, and free no-login blank templates on a pay-once per-style export model; verify measurements and tolerances on a physical fit sample before bulk production.
 
 ## 8. Cloud APIs & Developer Tools
 

@@ -118,6 +118,7 @@
 - **[Nor Canvas](https://norcanvas.com/)** — 在同一画布上组合文字、图片和视频。
 - **[Ace Data Cloud Studio](https://studio.acedata.cloud/)** — 用参考图制作品牌素材，商品图需[自行编排](https://docs.acedata.cloud/zh-Hans/use-cases/branded-ai-business-guide)。
 - **[Kleo AI](https://kleooai.com/)** — 用对话生成图片、短片和配音，可预估积分。
+- **[TechPack HQ](https://techpackhq.com/)** — 面向独立服装品牌与跨境卖家打样阶段的 AI 款式图与工艺单工作台，由参考图生成正反黑白技术款式图，并配套确定性 XS–XXL 跳码表、BOM 物料清单与免登录空白模板，采用按款一次性买断导出；打样与大货生产前仍需通过实物样衣核对尺寸与公差。
 
 ## 8. 云厂商 API 与开发者方案
 
