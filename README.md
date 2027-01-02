@@ -89,6 +89,7 @@
 - **[RemakeThat](https://remakethat.com/)** — 用 TikTok 或 Facebook 视频链接生成新脚本和无人出镜的带货视频。
 - **[Vidmoat](https://vidmoat.com/tools/product-link-to-video-ad)** — 从商品链接或素材生成竖版初剪，支持多轨编辑，高清导出需付费。
 - **[AdsTurbo](https://adsturbo.ai/)** — 从商品链接或参考广告生成数字人视频，支持多语言配音和口型同步。
+- **[VidTidy](https://vidtidy.cn/tools/subtitle-remover)** — 帮卖家本地化自有商品视频：替换内嵌字幕、清理水印并增强画质，不从静图生成新视频；[价格](https://vidtidy.cn/pricing)/[API](https://api.vidtidy.cn)。
 
 ### 5.3 数字人口播与种草视频
 
