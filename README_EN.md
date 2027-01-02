@@ -89,6 +89,7 @@ Check size charts against actual measurements or the supplier’s specifications
 - **[RemakeThat](https://remakethat.com/)** — Turns a TikTok or Facebook reference into a new script and faceless ad.
 - **[Vidmoat](https://vidmoat.com/tools/product-link-to-video-ad)** — Builds vertical rough cuts from links or footage, with multi-track editing and paid HD export.
 - **[AdsTurbo](https://adsturbo.ai/)** — Turns product links or reference ads into presenter videos with multilingual lip sync.
+- **[VidTidy](https://vidtidy.cn)** — Helps sellers localize their own product videos by replacing embedded subtitles and enhancing footage, without generating new video from still images.
 - **[AICar Video](https://aicarvideo.com/)** — The team uses AI to turn a dealer’s used-car listing photos into a 20-second vertical video, with the original listing remaining the source for mileage and condition.
 
 ### 5.3 Presenters and Social Ads
